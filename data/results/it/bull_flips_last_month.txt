@@ -1,6 +1,9 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 160
+window: 1 month ago   events: 142
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-01  (1 bull flips) --
+   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
 
 -- 2026-11-27  (2 bull flips) --
    CEM.MI    -1->1    rsma_50100    marg=NaN  CEMENTIR HOLDING Non-Energy Minerals
@@ -183,29 +186,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    RACE.MI   -1->1    rema_50100150 marg=si   FERRARI Consumer Durables
    SGF.MI    -1->1    rbo_150       marg=NaN  SOGEFI Producer Manufacturing
 
--- 2026-10-30  (5 bull flips) --
-   COM.MI    -1->1    rbo_20        marg=NaN  COMER INDUSTRIES Producer Manufacturing
-   COM.MI    -1->0    rtt_5020      marg=NaN  COMER INDUSTRIES Producer Manufacturing
-   ELN.MI    -1->1    rsma_50100    marg=NaN  EL.EN Health Technology
-   ELN.MI    -1->1    rsma_50100150 marg=NaN  EL.EN Health Technology
-   POPR.MI   -1->1    rsma_50100    marg=NaN  POLIGRAFICI PRINTING Consumer Services
-
--- 2026-10-29  (9 bull flips) --
-   DAN.MI    -1->1    rbo_20        marg=si   DANIELI & C Producer Manufacturing
-   DAN.MI    -1->0    rtt_5020      marg=si   DANIELI & C Producer Manufacturing
-   GSP.MI    -1->1    rsma_100150   marg=NaN  GAS PLUS Utilities
-   GSP.MI    -1->1    rsma_50100150 marg=NaN  GAS PLUS Utilities
-   IOT.MI    -1->1    rbo_20        marg=NaN  SECO Electronic Technology
-   IOT.MI    0->1    rtt_5020      marg=NaN  SECO Electronic Technology
-   POPR.MI   -1->1    rema_50100    marg=NaN  POLIGRAFICI PRINTING Consumer Services
-   SFT.MI    -1->1    rsma_50100    marg=NaN  SOFTLAB Technology Services
-   SFT.MI    -1->1    rsma_50100150 marg=NaN  SOFTLAB Technology Services
-
--- 2026-10-28  (5 bull flips) --
-   FCT.MI    -1->1    rsma_100150   marg=si   FINCANTIERI Producer Manufacturing
-   FCT.MI    -1->1    rsma_50100150 marg=si   FINCANTIERI Producer Manufacturing
-   TGYM.MI   -1->1    rbo_20        marg=si   TECHNOGYM Consumer Durables
-   TGYM.MI   -1->1    rbo_50        marg=si   TECHNOGYM Consumer Durables
-   TGYM.MI   -1->1    rtt_5020      marg=si   TECHNOGYM Consumer Durables
-
-Most frequent flippers: TLS.MIx11, SL.MIx7, SFT.MIx6, COM.MIx5, CYB.MIx5, GHC.MIx5, IOT.MIx4, ELN.MIx4, ICF.MIx4, SOL.MIx4
+Most frequent flippers: TLS.MIx12, SL.MIx7, CYB.MIx5, GHC.MIx5, ICF.MIx4, SOL.MIx4, UCG.MIx4, PIRC.MIx4, PHN.MIx4, ENV.MIx4
