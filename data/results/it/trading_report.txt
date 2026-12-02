@@ -1,11 +1,24 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-11-26 to 2026-12-01 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-11-27 to 2026-12-02 (Last 4 Days)
 ===============================================================================================
  last_date   signal  ticker  price      action  stop_loss  risk_pct
-2026-12-01 rtt_5020 EDNR.MI   1.75 ENTER SHORT   1.866286  6.644897
-2026-12-01 rtt_5020  MTS.MI   1.59   EXIT LONG   1.464286       NaN
+2026-12-02 rtt_5020 ABTG.MI  0.700  EXIT SHORT   0.803571       NaN
+2026-12-02 rtt_5020 ANIM.MI  6.770 ENTER SHORT   7.032857  3.882675
+2026-12-02 rtt_5020 BMPS.MI 11.046 ENTER SHORT  11.523143  4.319601
+2026-12-02 rtt_5020  ELC.MI  1.000 ENTER SHORT   1.073572  7.357153
+2026-12-02 rtt_5020 EQUI.MI  5.960 ENTER SHORT   6.287143  5.488977
+2026-12-02 rtt_5020   FM.MI  7.220   EXIT LONG   6.708571       NaN
+2026-12-02 rtt_5020  FPE.MI 63.500   EXIT LONG  60.071429       NaN
+2026-12-02 rtt_5020  GEO.MI  0.265 ENTER SHORT   0.277714  4.797843
+2026-12-02 rtt_5020  GSP.MI  7.120  ENTER LONG   6.724286  5.557786
+2026-12-02 rtt_5020  IMS.MI  0.524   EXIT LONG   0.498714       NaN
+2026-12-02 rtt_5020 MAPS.MI  2.420  EXIT SHORT   2.375714       NaN
+2026-12-02 rtt_5020 MARP.MI  2.080 ENTER SHORT   2.208571  6.181320
+2026-12-02 rtt_5020   PQ.MI  2.150 ENTER SHORT   2.257143  4.983385
+2026-12-02 rtt_5020  PRO.MI  1.620   EXIT LONG   1.562857       NaN
+2026-12-01 rtt_5020  COP.MI  7.100   EXIT LONG   7.085714       NaN
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-01)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-02)
 ===============================================================================================
