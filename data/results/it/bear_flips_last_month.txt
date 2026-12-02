@@ -1,7 +1,14 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 60
+window: 1 month ago   events: 65
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
+
+-- 2026-12-02  (5 bear flips) --
+   A2A.MI    1->-1   rema_50100    marg=si   A2A Utilities
+   ANIM.MI   1->-1   rbo_50        marg=si   ANIMA HOLDING Finance
+   ANIM.MI   0->-1   rtt_5020      marg=si   ANIMA HOLDING Finance
+   BRE.MI    1->-1   rbo_150       marg=si   BREMBO Producer Manufacturing
+   ISP.MI    1->-1   rema_100150   marg=si   INTESA SANPAOLO Finance
 
 -- 2026-11-27  (1 bear flips) --
    LDO.MI    1->-1   rsma_50100150 marg=si   LEONARDO Electronic Technology
@@ -103,4 +110,4 @@ filter: marginabile=si only (short-sellable names)
    UCG.MI    1->-1   rema_50100    marg=si   UNICREDIT Finance
    UCG.MI    1->-1   rema_50100150 marg=si   UNICREDIT Finance
 
-Most frequent flippers: IRE.MIx5, BRE.MIx5, UCG.MIx4, BC.MIx4, MONC.MIx4, ISP.MIx4, BGN.MIx3, LDO.MIx3, TRN.MIx3, PRT.MIx3
+Most frequent flippers: BRE.MIx6, IRE.MIx5, ISP.MIx5, UCG.MIx4, ANIM.MIx4, BC.MIx4, MONC.MIx4, BGN.MIx3, LDO.MIx3, TRN.MIx3
