@@ -1,7 +1,11 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 65
+window: 1 month ago   events: 63
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
+
+-- 2026-12-03  (2 bear flips) --
+   ANIM.MI   1->-1   rema_50100    marg=si   ANIMA HOLDING Finance
+   TGYM.MI   1->-1   rema_50100150 marg=si   TECHNOGYM Consumer Durables
 
 -- 2026-12-02  (5 bear flips) --
    A2A.MI    1->-1   rema_50100    marg=si   A2A Utilities
@@ -104,10 +108,4 @@ filter: marginabile=si only (short-sellable names)
    UCG.MI    1->-1   rsma_50100    marg=si   UNICREDIT Finance
    UCG.MI    1->-1   rsma_50100150 marg=si   UNICREDIT Finance
 
--- 2026-11-02  (4 bear flips) --
-   BGN.MI    1->-1   rema_50100    marg=si   BANCA GENERALI Finance
-   BGN.MI    1->-1   rema_50100150 marg=si   BANCA GENERALI Finance
-   UCG.MI    1->-1   rema_50100    marg=si   UNICREDIT Finance
-   UCG.MI    1->-1   rema_50100150 marg=si   UNICREDIT Finance
-
-Most frequent flippers: BRE.MIx6, IRE.MIx5, ISP.MIx5, UCG.MIx4, ANIM.MIx4, BC.MIx4, MONC.MIx4, BGN.MIx3, LDO.MIx3, TRN.MIx3
+Most frequent flippers: BRE.MIx6, ANIM.MIx5, IRE.MIx5, ISP.MIx5, BC.MIx4, MONC.MIx4, LDO.MIx3, TRN.MIx3, PRT.MIx3, ACE.MIx3
