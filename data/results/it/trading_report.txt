@@ -1,24 +1,18 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-11-27 to 2026-12-02 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-11-30 to 2026-12-03 (Last 4 Days)
 ===============================================================================================
- last_date   signal  ticker  price      action  stop_loss  risk_pct
-2026-12-02 rtt_5020 ABTG.MI  0.700  EXIT SHORT   0.803571       NaN
-2026-12-02 rtt_5020 ANIM.MI  6.770 ENTER SHORT   7.032857  3.882675
-2026-12-02 rtt_5020 BMPS.MI 11.046 ENTER SHORT  11.523143  4.319601
-2026-12-02 rtt_5020  ELC.MI  1.000 ENTER SHORT   1.073572  7.357153
-2026-12-02 rtt_5020 EQUI.MI  5.960 ENTER SHORT   6.287143  5.488977
-2026-12-02 rtt_5020   FM.MI  7.220   EXIT LONG   6.708571       NaN
-2026-12-02 rtt_5020  FPE.MI 63.500   EXIT LONG  60.071429       NaN
-2026-12-02 rtt_5020  GEO.MI  0.265 ENTER SHORT   0.277714  4.797843
-2026-12-02 rtt_5020  GSP.MI  7.120  ENTER LONG   6.724286  5.557786
-2026-12-02 rtt_5020  IMS.MI  0.524   EXIT LONG   0.498714       NaN
-2026-12-02 rtt_5020 MAPS.MI  2.420  EXIT SHORT   2.375714       NaN
-2026-12-02 rtt_5020 MARP.MI  2.080 ENTER SHORT   2.208571  6.181320
-2026-12-02 rtt_5020   PQ.MI  2.150 ENTER SHORT   2.257143  4.983385
-2026-12-02 rtt_5020  PRO.MI  1.620   EXIT LONG   1.562857       NaN
-2026-12-01 rtt_5020  COP.MI  7.100   EXIT LONG   7.085714       NaN
+ last_date   signal  ticker     price      action  stop_loss  risk_pct
+2026-12-03 rtt_5020  COP.MI  7.100000 ENTER SHORT   7.371429  3.822939
+2026-12-03 rtt_5020 ECNL.MI  1.340000   EXIT LONG   1.272000       NaN
+2026-12-03 rtt_5020  EPH.MI  1.310000   EXIT LONG   1.158572       NaN
+2026-12-03 rtt_5020 FARM.MI  0.214000  ENTER LONG   0.204000  4.672899
+2026-12-03 rtt_5020  FBK.MI 21.320000   EXIT LONG  20.541429       NaN
+2026-12-03 rtt_5020  FCT.MI 12.565000  ENTER LONG  11.686428  6.992213
+2026-12-03 rtt_5020 LUVE.MI 65.699997  ENTER LONG  60.357139  8.132204
+2026-12-03 rtt_5020   OS.MI 53.200001  ENTER LONG  49.585715  6.793771
+2026-12-03 rtt_5020  TNX.MI  0.650000  EXIT SHORT   0.450571       NaN
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-02)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-03)
 ===============================================================================================
