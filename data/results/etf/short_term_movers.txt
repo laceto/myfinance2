@@ -2,70 +2,70 @@ ETF short-term movers — who is up and who is down
 universe: 264 ETFs   (windows: 1D, 1W; returns: simple)
 liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -> 264 of 535 ETFs; drop |1-day move| > 50% (split/re-denomination)
 
-== 1D  —  173 up / 63 down / 28 flat  (median +0.2%) ==
+== 1D  —  60 up / 168 down / 36 flat  (median -0.3%) ==
   UP (top 15):
-     1. IKRA.AS      +5.3%  iShares MSCI Korea UCITS ETF (Dist)
-     2. KRW.PA       +4.9%  Amundi MSCI Korea UCITS ETF Acc
-     3. BATT.AS      +3.9%  L&G Battery Value-Chain UCITS ETF
-     4. AINF.AS      +3.6%  iShares AI Infrastructure UCITS ETF USD (Acc)
-     5. ARKI.MI      +3.4%  ARK Artificial Intelligence & Robotics UCITS ETF USD Accumulating
-     6. GOLD.AS      +2.7%  Amundi Physical Gold ETC (C)
-     7. FEMI.MI      +2.7%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
-     8. ARKG.MI      +2.6%  ARK Genomic Revolution UCITS ETF USD Accumulating
-     9. LQQ.PA       +2.2%  Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF Acc
-    10. MATW.PA      +2.0%  Amundi S&P Global Materials ESG UCITS ETF DR EUR (A)
-    11. EMXC.PA      +2.0%  Amundi MSCI Emerging Ex China UCITS ETF Acc
-    12. AASI.PA      +2.0%  Amundi MSCI Emerging Markets Asia UCITS ETF EUR (C)
-    13. ARKK.MI      +2.0%  ARK Innovation UCITS ETF USD Accumulating
-    14. EXCD.AS      +1.9%  iShares MSCI EM ex-China UCITS ETF USD (Dist)
-    15. COPX.MI      +1.6%  Global X Copper Miners UCITS ETF USD Accumulating
+     1. DSP5.PA      +2.5%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
+     2. XDWS.MI      +1.5%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
+     3. INDO.PA      +1.5%  Amundi MSCI Indonesia UCITS ETF Acc
+     4. HLTW.PA      +1.3%  Amundi MSCI World Health Care UCITS ETF EUR Acc
+     5. UINC.L       +1.3%  First Trust US Equity Income UCITS ETF Dist
+     6. LYHLTW.SW    +1.2%  Amundi MSCI World Health Care UCITS ETF USD Acc
+     7. ESIH.L       +1.1%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
+     8. HPRA.L       +0.9%  HSBC FTSE EPRA NAREIT Developed UCITS ETF USD (Acc)
+     9. XSMC.SW      +0.8%  Xtrackers Swiss Large Cap UCITS ETF 1C
+    10. HLT.PA       +0.8%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
+    11. XASX.L       +0.7%  Xtrackers MSCI UK ESG UCITS ETF 1D
+    12. XDWU.MI      +0.7%  Xtrackers MSCI World Utilities UCITS ETF 1C
+    13. UTI.PA       +0.7%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
+    14. IPRP.AS      +0.7%  iShares European Property Yield UCITS ETF
+    15. EPRU.AS      +0.7%  Amundi FTSE EPRA NAREIT Global UCITS ETF Acc
   DOWN (bottom 15):
-     1. HYPE.SW      -6.9%  21shares Hyperliquid ETP
-     2. SLNC.PA      -4.2%  CoinShares Physical Staked Solana
-     3. BCHN.MI      -2.3%  Invesco CoinShares Global Blockchain UCITS ETF Acc
-     4. INDO.PA      -1.9%  Amundi MSCI Indonesia UCITS ETF Acc
-     5. STN.PA       -1.8%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
-     6. BNKE.PA      -1.6%  Amundi Euro Stoxx Banks UCITS ETF Acc
-     7. LEVMIB.MI    -1.5%  Amundi FTSE MIB Daily (2x) Leveraged UCITS ETF Dist
-     8. STZ.PA       -1.5%  State Street SPDR MSCI Europe Financials UCITS ETF EUR
-     9. BNK.PA       -1.3%  Amundi STOXX Europe 600 Banks UCITS ETF Acc
-    10. ALAT.PA      -1.3%  Amundi MSCI Emerging Markets Latin America UCITS ETF EUR (C)
-    11. CEC.PA       -1.3%  Amundi MSCI Eastern Europe Ex Russia UCITS ETF Acc
-    12. XDWF.MI      -1.2%  Xtrackers MSCI World Financials UCITS ETF 1C
-    13. LYSPH.SW     -1.2%  Amundi Core S&P 500 Swap UCITS ETF CHF Hedged Dist
-    14. CD8.PA       -1.2%  Amundi MSCI EMU High Dividend UCITS ETF UCITS ETF Acc
-    15. SEL.PA       -1.0%  Amundi Stoxx Europe Select Dividend 30 UCITS ETF Dist
+     1. IKRA.AS      -5.8%  iShares MSCI Korea UCITS ETF (Dist)
+     2. KRW.PA       -5.8%  Amundi MSCI Korea UCITS ETF Acc
+     3. BATT.AS      -4.6%  L&G Battery Value-Chain UCITS ETF
+     4. ARKK.MI      -4.2%  ARK Innovation UCITS ETF USD Accumulating
+     5. LQQ.PA       -3.7%  Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF Acc
+     6. BCHN.MI      -3.6%  Invesco CoinShares Global Blockchain UCITS ETF Acc
+     7. AINF.AS      -3.6%  iShares AI Infrastructure UCITS ETF USD (Acc)
+     8. ARKI.MI      -3.5%  ARK Artificial Intelligence & Robotics UCITS ETF USD Accumulating
+     9. EXCD.AS      -3.5%  iShares MSCI EM ex-China UCITS ETF USD (Dist)
+    10. COPX.MI      -3.5%  Global X Copper Miners UCITS ETF USD Accumulating
+    11. ARKG.MI      -3.0%  ARK Genomic Revolution UCITS ETF USD Accumulating
+    12. AASI.PA      -2.9%  Amundi MSCI Emerging Markets Asia UCITS ETF EUR (C)
+    13. EMXC.PA      -2.9%  Amundi MSCI Emerging Ex China UCITS ETF Acc
+    14. GOLD.AS      -2.8%  Amundi Physical Gold ETC (C)
+    15. AJEUAS.MI    -2.7%  UBS MSCI AC Asia ex Japan SF UCITS ETF USD acc
 
-== 1W  —  233 up / 15 down / 16 flat  (median +3.2%) ==
+== 1W  —  232 up / 13 down / 19 flat  (median +1.9%) ==
   UP (top 15):
-     1. KRW.PA      +22.9%  Amundi MSCI Korea UCITS ETF Acc
-     2. IKRA.AS     +22.8%  iShares MSCI Korea UCITS ETF (Dist)
-     3. ARKG.MI     +15.5%  ARK Genomic Revolution UCITS ETF USD Accumulating
-     4. BATT.AS     +15.1%  L&G Battery Value-Chain UCITS ETF
-     5. ARKI.MI     +14.2%  ARK Artificial Intelligence & Robotics UCITS ETF USD Accumulating
-     6. ARKK.MI     +12.9%  ARK Innovation UCITS ETF USD Accumulating
-     7. LQQ.PA      +12.6%  Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF Acc
-     8. COPX.MI     +11.2%  Global X Copper Miners UCITS ETF USD Accumulating
-     9. AINF.AS     +10.8%  iShares AI Infrastructure UCITS ETF USD (Acc)
-    10. EMXC.PA      +9.5%  Amundi MSCI Emerging Ex China UCITS ETF Acc
-    11. AASI.PA      +9.2%  Amundi MSCI Emerging Markets Asia UCITS ETF EUR (C)
-    12. FEMI.MI      +9.1%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
-    13. XMK9.MI      +8.5%  Xtrackers MSCI Japan UCITS ETF 4C - EUR Hedged
-    14. BRES.PA      +8.5%  Amundi STOXX Europe 600 Basic Resources UCITS ETF Acc
-    15. AJEUAS.MI    +8.4%  UBS MSCI AC Asia ex Japan SF UCITS ETF USD acc
+     1. ARKG.MI     +10.7%  ARK Genomic Revolution UCITS ETF USD Accumulating
+     2. KRW.PA       +9.8%  Amundi MSCI Korea UCITS ETF Acc
+     3. IKRA.AS      +9.5%  iShares MSCI Korea UCITS ETF (Dist)
+     4. FEMI.MI      +7.7%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
+     5. ARKK.MI      +6.0%  ARK Innovation UCITS ETF USD Accumulating
+     6. ARKI.MI      +5.8%  ARK Artificial Intelligence & Robotics UCITS ETF USD Accumulating
+     7. BATT.AS      +5.2%  L&G Battery Value-Chain UCITS ETF
+     8. LQQ.PA       +5.1%  Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF Acc
+     9. BTEC.SW      +4.8%  iShares Nasdaq US Biotechnology UCITS ETF
+    10. AINF.AS      +4.6%  iShares AI Infrastructure UCITS ETF USD (Acc)
+    11. CL2.PA       +4.5%  Amundi MSCI USA Daily (2x) Leveraged UCITS ETF Acc
+    12. UTIW.MI      +4.5%  Amundi S&P Global Utilities ESG UCITS ETF DR EUR (A)
+    13. GRE.PA       +4.4%  Amundi MSCI Greece UCITS ETF Dist
+    14. EMXC.PA      +4.2%  Amundi MSCI Emerging Ex China UCITS ETF Acc
+    15. XDN0.SW      +4.1%  Xtrackers MSCI Nordic UCITS ETF 1D
   DOWN (bottom 15):
-     1. XBRMIB.MI    -6.9%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
-     2. BXX.PA       -6.5%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
-     3. DSP5.PA      -3.8%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
-     4. BERMIB.MI    -3.3%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
-     5. BSX.PA       -3.3%  Amundi EURO STOXX 50 Daily (-1x) Inverse UCITS ETF Acc
-     6. SHC.PA       -3.1%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
-     7. SLNC.PA      -1.4%  CoinShares Physical Staked Solana
-     8. AGGG.L       -1.0%  iShares Core Global Aggregate Bond UCITS ETF
-     9. EPRU.AS      -1.0%  Amundi FTSE EPRA NAREIT Global UCITS ETF Acc
-    10. UINC.L       -1.0%  First Trust US Equity Income UCITS ETF Dist
-    11. USCBC.PA     -0.8%  BNP Paribas Easy USD Corporate Bond SRI Fossil Free UCITS ETF Acc
-    12. HPRA.L       -0.8%  HSBC FTSE EPRA NAREIT Developed UCITS ETF USD (Acc)
-    13. LYHLTW.SW    -0.6%  Amundi MSCI World Health Care UCITS ETF USD Acc
-    14. AFLT.PA      -0.2%  Amundi Floating Rate USD Corporate ESG UCITS ETF USD (C)
-    15. XDWS.MI      -0.1%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
+     1. SLNC.PA      -6.0%  CoinShares Physical Staked Solana
+     2. BXX.PA       -3.9%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
+     3. HYPE.SW      -3.9%  21shares Hyperliquid ETP
+     4. ALAT.PA      -3.3%  Amundi MSCI Emerging Markets Latin America UCITS ETF EUR (C)
+     5. XBRMIB.MI    -2.7%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
+     6. SHC.PA       -2.5%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
+     7. BSX.PA       -2.0%  Amundi EURO STOXX 50 Daily (-1x) Inverse UCITS ETF Acc
+     8. BERMIB.MI    -1.3%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
+     9. USCBC.PA     -0.9%  BNP Paribas Easy USD Corporate Bond SRI Fossil Free UCITS ETF Acc
+    10. AGGG.L       -0.8%  iShares Core Global Aggregate Bond UCITS ETF
+    11. DSP5.PA      -0.8%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
+    12. STZ.PA       -0.1%  State Street SPDR MSCI Europe Financials UCITS ETF EUR
+    13. BCHN.MI      -0.0%  Invesco CoinShares Global Blockchain UCITS ETF Acc
+    14. QRGD.L       +0.0%  CT QR Series Global Equity Active UCITS ETF USD Dist
+    15. MIVO.L       +0.0%  Amundi MSCI Europe Minimum Volatility Factor UCITS ETF EUR (C)
