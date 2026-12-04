@@ -1,6 +1,9 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 156
+window: 1 month ago   events: 155
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-04  (1 bull flips) --
+   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
 
 -- 2026-12-03  (11 bull flips) --
    AVIO.MI   -1->1    rema_100150   marg=NaN  AVIO Electronic Technology
@@ -198,8 +201,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    MB.MI     -1->1    rbo_20        marg=si   MEDIOBANCA Finance
    MB.MI     -1->0    rtt_5020      marg=si   MEDIOBANCA Finance
 
--- 2026-11-03  (2 bull flips) --
-   SL.MI     -1->1    rbo_20        marg=NaN  SANLORENZO Consumer Durables
-   SL.MI     -1->0    rtt_5020      marg=NaN  SANLORENZO Consumer Durables
-
-Most frequent flippers: TLS.MIx14, SL.MIx8, CYB.MIx5, GHC.MIx5, TIP.MIx5, ICF.MIx4, SOL.MIx4, UCG.MIx4, PIRC.MIx4, PHN.MIx4
+Most frequent flippers: TLS.MIx15, SL.MIx6, CYB.MIx5, GHC.MIx5, TIP.MIx5, ICF.MIx4, SOL.MIx4, UCG.MIx4, PIRC.MIx4, PHN.MIx4

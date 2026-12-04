@@ -1,7 +1,11 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 63
+window: 1 month ago   events: 58
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
+
+-- 2026-12-04  (2 bear flips) --
+   HER.MI    1->-1   rsma_50100150 marg=si   HERA Utilities
+   WBD.MI    1->-1   rsma_50100150 marg=si   WEBUILD Industrial Services
 
 -- 2026-12-03  (2 bear flips) --
    ANIM.MI   1->-1   rema_50100    marg=si   ANIMA HOLDING Finance
@@ -99,13 +103,4 @@ filter: marginabile=si only (short-sellable names)
    IRE.MI    1->-1   rbo_20        marg=si   IREN Utilities
    IRE.MI    1->0    rtt_5020      marg=si   IREN Utilities
 
--- 2026-11-03  (7 bear flips) --
-   ANIM.MI   1->-1   rbo_20        marg=si   ANIMA HOLDING Finance
-   ANIM.MI   1->0    rtt_5020      marg=si   ANIMA HOLDING Finance
-   SFER.MI   1->-1   rsma_100150   marg=si   SALVATORE FERRAGAMO Consumer Non-Durables
-   SPM.MI    1->-1   rbo_20        marg=si   SAIPEM Industrial Services
-   SPM.MI    1->0    rtt_5020      marg=si   SAIPEM Industrial Services
-   UCG.MI    1->-1   rsma_50100    marg=si   UNICREDIT Finance
-   UCG.MI    1->-1   rsma_50100150 marg=si   UNICREDIT Finance
-
-Most frequent flippers: BRE.MIx6, ANIM.MIx5, IRE.MIx5, ISP.MIx5, BC.MIx4, MONC.MIx4, LDO.MIx3, TRN.MIx3, PRT.MIx3, ACE.MIx3
+Most frequent flippers: BRE.MIx6, IRE.MIx5, ISP.MIx5, BC.MIx4, MONC.MIx4, LDO.MIx3, TRN.MIx3, PRT.MIx3, ACE.MIx3, ANIM.MIx3
