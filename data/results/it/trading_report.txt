@@ -1,18 +1,11 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-11-30 to 2026-12-03 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-12-01 to 2026-12-04 (Last 4 Days)
 ===============================================================================================
- last_date   signal  ticker     price      action  stop_loss  risk_pct
-2026-12-03 rtt_5020  COP.MI  7.100000 ENTER SHORT   7.371429  3.822939
-2026-12-03 rtt_5020 ECNL.MI  1.340000   EXIT LONG   1.272000       NaN
-2026-12-03 rtt_5020  EPH.MI  1.310000   EXIT LONG   1.158572       NaN
-2026-12-03 rtt_5020 FARM.MI  0.214000  ENTER LONG   0.204000  4.672899
-2026-12-03 rtt_5020  FBK.MI 21.320000   EXIT LONG  20.541429       NaN
-2026-12-03 rtt_5020  FCT.MI 12.565000  ENTER LONG  11.686428  6.992213
-2026-12-03 rtt_5020 LUVE.MI 65.699997  ENTER LONG  60.357139  8.132204
-2026-12-03 rtt_5020   OS.MI 53.200001  ENTER LONG  49.585715  6.793771
-2026-12-03 rtt_5020  TNX.MI  0.650000  EXIT SHORT   0.450571       NaN
+ last_date   signal  ticker  price     action  stop_loss  risk_pct
+2026-12-04 rtt_5020  ABP.MI  5.700 EXIT SHORT   5.752857       NaN
+2026-12-04 rtt_5020 GAMB.MI  0.298 ENTER LONG   0.270571   9.20422
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-03)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-04)
 ===============================================================================================
