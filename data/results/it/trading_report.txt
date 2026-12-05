@@ -3,8 +3,8 @@
   ACTIONABLE TRADES: 2026-12-01 to 2026-12-04 (Last 4 Days)
 ===============================================================================================
  last_date   signal  ticker  price     action  stop_loss  risk_pct
-2026-12-04 rtt_5020  ABP.MI  5.700 EXIT SHORT   5.752857       NaN
-2026-12-04 rtt_5020 GAMB.MI  0.298 ENTER LONG   0.270571   9.20422
+2026-12-04 rtt_5020  ICF.MI  6.000 EXIT SHORT   6.314286       NaN
+2026-12-04 rtt_5020 JUVE.MI  1.465 EXIT SHORT   1.666857       NaN
 
 ===============================================================================================
   LATEST STATUS FOR ACTIVE SIGNALS (2026-12-04)
