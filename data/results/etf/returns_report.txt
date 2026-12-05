@@ -1,8 +1,8 @@
 ETF multi-timeframe return analysis — top out-performers
-universe: 264 ETFs   (returns: simple, cumulative, close-to-close)
-liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -> 264 of 535 ETFs; drop |1-day move| > 50% (split/re-denomination)
+universe: 266 ETFs   (returns: simple, cumulative, close-to-close)
+liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -> 266 of 535 ETFs; drop |1-day move| > 50% (split/re-denomination)
 
-== 1W  (universe median +1.9%) ==
+== 1W  (universe median +1.8%) ==
    1. ARKG.MI     +10.7%  ARK Genomic Revolution UCITS ETF USD Accumulating
    2. KRW.PA       +9.8%  Amundi MSCI Korea UCITS ETF Acc
    3. IKRA.AS      +9.5%  iShares MSCI Korea UCITS ETF (Dist)
@@ -15,9 +15,9 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
   10. AINF.AS      +4.6%  iShares AI Infrastructure UCITS ETF USD (Acc)
   11. CL2.PA       +4.5%  Amundi MSCI USA Daily (2x) Leveraged UCITS ETF Acc
   12. UTIW.MI      +4.5%  Amundi S&P Global Utilities ESG UCITS ETF DR EUR (A)
-  13. GRE.PA       +4.4%  Amundi MSCI Greece UCITS ETF Dist
-  14. EMXC.PA      +4.2%  Amundi MSCI Emerging Ex China UCITS ETF Acc
-  15. XDN0.SW      +4.1%  Xtrackers MSCI Nordic UCITS ETF 1D
+  13. XDN0.SW      +4.4%  Xtrackers MSCI Nordic UCITS ETF 1D
+  14. GRE.PA       +4.4%  Amundi MSCI Greece UCITS ETF Dist
+  15. EMXC.PA      +4.2%  Amundi MSCI Emerging Ex China UCITS ETF Acc
 
 == 1M  (universe median -0.6%) ==
    1. INDO.PA     +16.7%  Amundi MSCI Indonesia UCITS ETF Acc
@@ -29,12 +29,12 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
    7. BTEC.SW      +4.9%  iShares Nasdaq US Biotechnology UCITS ETF
    8. STU.PA       +4.6%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
    9. ESIH.L       +4.5%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
-  10. UTI.PA       +4.3%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
-  11. SMARTU.MI    +4.3%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
-  12. HLT.PA       +4.0%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
-  13. XDWS.MI      +3.7%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
-  14. XDEB.MI      +3.6%  Xtrackers MSCI World Minimum Volatility UCITS ETF 1C
-  15. FEMI.MI      +3.5%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
+  10. XUHC.SW      +4.4%  Xtrackers MSCI USA Health Care UCITS ETF 1D
+  11. UTI.PA       +4.3%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
+  12. SMARTU.MI    +4.3%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+  13. HLT.PA       +4.0%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
+  14. XDWS.MI      +3.7%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
+  15. XDEB.MI      +3.6%  Xtrackers MSCI World Minimum Volatility UCITS ETF 1C
 
 == 3M  (universe median -0.8%) ==
    1. XDWS.MI     +17.9%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
@@ -44,11 +44,11 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
    5. INR.PA      +14.3%  Amundi MSCI India Swap UCITS ETF EUR Acc
    6. STU.PA      +13.6%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
    7. ESIH.L      +13.5%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
-   8. UTI.PA      +12.9%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
-   9. XDWU.MI     +12.3%  Xtrackers MSCI World Utilities UCITS ETF 1C
-  10. UTIW.MI     +12.2%  Amundi S&P Global Utilities ESG UCITS ETF DR EUR (A)
-  11. XDEB.MI     +10.7%  Xtrackers MSCI World Minimum Volatility UCITS ETF 1C
-  12. XUHC.SW     +10.5%  Xtrackers MSCI USA Health Care UCITS ETF 1D
+   8. XUHC.SW     +13.0%  Xtrackers MSCI USA Health Care UCITS ETF 1D
+   9. UTI.PA      +12.9%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
+  10. XDWU.MI     +12.3%  Xtrackers MSCI World Utilities UCITS ETF 1C
+  11. UTIW.MI     +12.2%  Amundi S&P Global Utilities ESG UCITS ETF DR EUR (A)
+  12. XDEB.MI     +10.7%  Xtrackers MSCI World Minimum Volatility UCITS ETF 1C
   13. CD9.PA       +9.0%  Amundi MSCI Europe High Dividend Factor UCITS ETF EUR (C)
   14. WELE.MI      +8.8%  Amundi S&P 500 Equal Weight ESG UCITS ETF Acc
   15. MVEU.MI      +8.8%  iShares Edge MSCI Europe Minimum Volatility UCITS ETF
