@@ -1,6 +1,13 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 151
+window: 1 month ago   events: 131
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-07  (5 bull flips) --
+   CIRC.MI   -1->1    rbo_20        marg=NaN  CIRCLE Commercial Services
+   CIRC.MI   0->1    rtt_5020      marg=NaN  CIRCLE Commercial Services
+   TEN.MI    -1->1    rbo_20        marg=si   TENARIS Non-Energy Minerals
+   TEN.MI    0->1    rtt_5020      marg=si   TENARIS Non-Energy Minerals
+   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
 
 -- 2026-12-04  (3 bull flips) --
    TEN.MI    -1->1    rsma_100150   marg=si   TENARIS Non-Energy Minerals
@@ -166,33 +173,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    IEG.MI    -1->1    rbo_20        marg=NaN  ITALIAN EXHIBITION GROUP Commercial Services
    IEG.MI    0->1    rtt_5020      marg=NaN  ITALIAN EXHIBITION GROUP Commercial Services
 
--- 2026-11-06  (11 bull flips) --
-   ENI.MI    -1->1    rsma_100150   marg=si   ENI Energy Minerals
-   ENI.MI    -1->1    rsma_50100150 marg=si   ENI Energy Minerals
-   PINF.MI   -1->1    rbo_20        marg=NaN  PININFARINA SPA Consumer Durables
-   PINF.MI   0->1    rtt_5020      marg=NaN  PININFARINA SPA Consumer Durables
-   PIRC.MI   -1->1    rbo_20        marg=NaN  PIRELLI & C Consumer Durables
-   PIRC.MI   -1->1    rema_100150   marg=NaN  PIRELLI & C Consumer Durables
-   PIRC.MI   -1->1    rema_50100150 marg=NaN  PIRELLI & C Consumer Durables
-   PIRC.MI   0->1    rtt_5020      marg=NaN  PIRELLI & C Consumer Durables
-   PST.MI    -1->1    rsma_50100150 marg=si   POSTE ITALIANE Finance
-   SOL.MI    -1->1    rema_100150   marg=NaN  SOL Process Industries
-   SOL.MI    -1->1    rema_50100150 marg=NaN  SOL Process Industries
-
--- 2026-11-05  (14 bull flips) --
-   BMPS.MI   -1->1    rbo_20        marg=NaN  BANCA MONTE PASCHI SIENA Finance
-   BMPS.MI   -1->0    rtt_5020      marg=NaN  BANCA MONTE PASCHI SIENA Finance
-   CDG.MI    -1->1    rsma_100150   marg=NaN  CASTA DIVA GROUP Commercial Services
-   CDG.MI    -1->1    rsma_50100150 marg=NaN  CASTA DIVA GROUP Commercial Services
-   CDG.MI    -1->1    rtt_5020      marg=NaN  CASTA DIVA GROUP Commercial Services
-   CYB.MI    -1->1    rema_50100150 marg=NaN  CYBEROO Technology Services
-   SOL.MI    -1->1    rbo_150       marg=NaN  SOL Process Industries
-   SOL.MI    -1->1    rsma_50100    marg=NaN  SOL Process Industries
-   SOM.MI    -1->1    rsma_50100    marg=NaN  SOMEC Consumer Durables
-   SOM.MI    -1->1    rsma_50100150 marg=NaN  SOMEC Consumer Durables
-   UCG.MI    -1->1    rbo_20        marg=si   UNICREDIT Finance
-   UCG.MI    -1->0    rtt_5020      marg=si   UNICREDIT Finance
-   UNI.MI    -1->1    rbo_20        marg=si   UNIPOL Finance
-   UNI.MI    -1->0    rtt_5020      marg=si   UNIPOL Finance
-
-Most frequent flippers: TLS.MIx15, SL.MIx6, CYB.MIx5, GHC.MIx5, TIP.MIx5, SOL.MIx4, UCG.MIx4, PIRC.MIx4, PHN.MIx4, ENV.MIx4
+Most frequent flippers: TLS.MIx16, SL.MIx6, GHC.MIx5, TIP.MIx5, PHN.MIx4, CYB.MIx4, ENV.MIx4, SFT.MIx4, BO.MIx4, TEN.MIx4
