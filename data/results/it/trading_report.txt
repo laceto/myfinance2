@@ -1,11 +1,18 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-12-01 to 2026-12-04 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-12-02 to 2026-12-07 (Last 4 Days)
 ===============================================================================================
- last_date   signal  ticker  price     action  stop_loss  risk_pct
-2026-12-04 rtt_5020  ICF.MI  6.000 EXIT SHORT   6.314286       NaN
-2026-12-04 rtt_5020 JUVE.MI  1.465 EXIT SHORT   1.666857       NaN
+ last_date   signal  ticker     price      action  stop_loss  risk_pct
+2026-12-07 rtt_5020  A2A.MI  2.196000 ENTER SHORT   2.256286  2.745252
+2026-12-07 rtt_5020 CIRC.MI 18.450001  ENTER LONG  17.071429  7.471933
+2026-12-07 rtt_5020 EDAC.MI  1.225000  EXIT SHORT   1.196429       NaN
+2026-12-07 rtt_5020 MAPS.MI  2.380000  ENTER LONG   2.227143  6.422574
+2026-12-07 rtt_5020   MB.MI 25.750000 ENTER SHORT  26.870000  4.349516
+2026-12-07 rtt_5020  OLI.MI  1.224000   EXIT LONG   1.128857       NaN
+2026-12-07 rtt_5020 RETI.MI  1.610000  ENTER LONG   1.528571  5.057675
+2026-12-07 rtt_5020  TEN.MI 26.680000  ENTER LONG  25.470000  4.535232
+2026-12-07 rtt_5020  VNT.MI  0.710000  EXIT SHORT   0.690000       NaN
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-04)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-07)
 ===============================================================================================
