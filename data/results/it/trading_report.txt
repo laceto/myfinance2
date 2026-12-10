@@ -1,14 +1,19 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-12-03 to 2026-12-08 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-12-07 to 2026-12-10 (Last 4 Days)
 ===============================================================================================
- last_date   signal ticker  price      action  stop_loss  risk_pct
-2026-12-08 rtt_5020  GE.MI 11.450  EXIT SHORT  11.800000       NaN
-2026-12-08 rtt_5020 ITW.MI  0.700 ENTER SHORT   0.774571  10.65306
-2026-12-08 rtt_5020 TRN.MI  9.330   EXIT LONG   9.200286       NaN
-2026-12-08 rtt_5020 TSL.MI  0.067  EXIT SHORT   0.070957       NaN
-2026-12-08 rtt_5020 VNT.MI  0.760  ENTER LONG   0.687857   9.49248
+ last_date   signal  ticker     price     action  stop_loss  risk_pct
+2026-12-10 rtt_5020   BC.MI 82.860001  EXIT LONG  80.354283       NaN
+2026-12-10 rtt_5020  CIR.MI  0.760000  EXIT LONG   0.718714       NaN
+2026-12-10 rtt_5020  COM.MI 47.200001 ENTER LONG  44.900000  4.872882
+2026-12-10 rtt_5020  DOV.MI  1.799000  EXIT LONG   1.680714       NaN
+2026-12-10 rtt_5020  GHC.MI  5.000000  EXIT LONG   4.980000       NaN
+2026-12-10 rtt_5020  OVS.MI  6.010000  EXIT LONG   5.764286       NaN
+2026-12-10 rtt_5020  TYA.MI 18.500000 ENTER LONG  17.750000  4.054053
+2026-12-10 rtt_5020  UNI.MI 26.430000 EXIT SHORT  27.161430       NaN
+2026-12-09 rtt_5020 CALT.MI  9.690000 ENTER LONG   9.255714  4.481790
+2026-12-09 rtt_5020   TB.MI  0.318000 EXIT SHORT   0.333857       NaN
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-08)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-10)
 ===============================================================================================
