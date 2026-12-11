@@ -1,6 +1,15 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 143
+window: 1 month ago   events: 144
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-11  (7 bull flips) --
+   AVIO.MI   -1->1    rsma_100150   marg=NaN  AVIO Electronic Technology
+   AVIO.MI   -1->1    rsma_50100150 marg=NaN  AVIO Electronic Technology
+   DIS.MI    -1->1    rbo_20        marg=NaN  D'AMICO Transportation
+   DIS.MI    0->1    rtt_5020      marg=NaN  D'AMICO Transportation
+   LDO.MI    -1->1    rbo_150       marg=si   LEONARDO Electronic Technology
+   LDO.MI    -1->1    rsma_50100    marg=si   LEONARDO Electronic Technology
+   LDO.MI    -1->1    rsma_50100150 marg=si   LEONARDO Electronic Technology
 
 -- 2026-12-10  (10 bull flips) --
    CALT.MI   -1->1    rbo_50        marg=NaN  CALTAGIRONE Non-Energy Minerals
@@ -179,12 +188,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    UCG.MI    -1->1    rema_50100    marg=si   UNICREDIT Finance
    UCG.MI    -1->1    rema_50100150 marg=si   UNICREDIT Finance
 
--- 2026-11-10  (6 bull flips) --
-   BMED.MI   -1->1    rbo_20        marg=si   BANCA MEDIOLANUM Finance
-   BMED.MI   0->1    rtt_5020      marg=si   BANCA MEDIOLANUM Finance
-   PHN.MI    -1->1    rbo_50        marg=NaN  PHARMANUTRA Health Technology
-   PHN.MI    0->1    rtt_5020      marg=NaN  PHARMANUTRA Health Technology
-   SFL.MI    -1->1    rbo_150       marg=si   SAFILO GROUP Health Technology
-   SGF.MI    -1->1    rema_50100    marg=NaN  SOGEFI Producer Manufacturing
-
-Most frequent flippers: TLS.MIx18, TIP.MIx7, CYB.MIx6, SL.MIx6, GHC.MIx5, ENAV.MIx5, COM.MIx5, PHN.MIx4, ENV.MIx4, SFT.MIx4
+Most frequent flippers: TLS.MIx18, TIP.MIx7, CYB.MIx6, SL.MIx6, GHC.MIx5, ENAV.MIx5, COM.MIx5, AVIO.MIx5, DIS.MIx4, ENV.MIx4
