@@ -2,7 +2,7 @@ ETF multi-timeframe return analysis — top out-performers
 universe: 266 ETFs   (returns: simple, cumulative, close-to-close)
 liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -> 266 of 535 ETFs; drop |1-day move| > 50% (split/re-denomination)
 
-== 1W  (universe median -3.4%) ==
+== 1W  (universe median -3.3%) ==
    1. BXX.PA       +6.9%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
    2. XBRMIB.MI    +5.0%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
    3. BSX.PA       +3.6%  Amundi EURO STOXX 50 Daily (-1x) Inverse UCITS ETF Acc
@@ -10,14 +10,14 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
    5. SHC.PA       +2.9%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
    6. BERMIB.MI    +2.5%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
    7. GOLD.AS      +2.1%  Amundi Physical Gold ETC (C)
-   8. USCBC.PA     +1.0%  BNP Paribas Easy USD Corporate Bond SRI Fossil Free UCITS ETF Acc
-   9. MIDD.SW      +1.0%  iShares FTSE 250 UCITS ETF
-  10. AGGG.L       +0.8%  iShares Core Global Aggregate Bond UCITS ETF
-  11. INR.PA       +0.6%  Amundi MSCI India Swap UCITS ETF EUR Acc
-  12. FBIE.MI      +0.5%  Fidelity EUR Corporate Bond Research Enhanced UCITS ETF Acc
-  13. SEUGB.MI     +0.5%  BNP Paribas Easy ESG Enhanced EUR Government Bond UCITS ETF Acc
-  14. CRP.PA       +0.5%  Amundi EUR Corporate Bond Climate Paris Aligned UCITS ETF Acc
-  15. MIVO.L       +0.4%  Amundi MSCI Europe Minimum Volatility Factor UCITS ETF EUR (C)
+   8. AIGU.MI      +2.1%  BNP Paribas Easy II Global High Yield Opportunities UCITS ETF USD Dist
+   9. USCBC.PA     +1.0%  BNP Paribas Easy USD Corporate Bond SRI Fossil Free UCITS ETF Acc
+  10. MIDD.SW      +1.0%  iShares FTSE 250 UCITS ETF
+  11. AGGG.L       +0.8%  iShares Core Global Aggregate Bond UCITS ETF
+  12. INR.PA       +0.6%  Amundi MSCI India Swap UCITS ETF EUR Acc
+  13. FBIE.MI      +0.5%  Fidelity EUR Corporate Bond Research Enhanced UCITS ETF Acc
+  14. SEUGB.MI     +0.5%  BNP Paribas Easy ESG Enhanced EUR Government Bond UCITS ETF Acc
+  15. CRP.PA       +0.5%  Amundi EUR Corporate Bond Climate Paris Aligned UCITS ETF Acc
 
 == 1M  (universe median -4.6%) ==
    1. BXX.PA      +12.3%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
@@ -28,15 +28,15 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
    6. INDO.PA      +5.9%  Amundi MSCI Indonesia UCITS ETF Acc
    7. INR.PA       +5.9%  Amundi MSCI India Swap UCITS ETF EUR Acc
    8. BERMIB.MI    +5.3%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
-   9. SMARTU.MI    +2.9%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
-  10. SHC.PA       +2.5%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
-  11. AIGU.MI      +1.9%  BNP Paribas Easy II Global High Yield Opportunities UCITS ETF USD Dist
+   9. AIGU.MI      +4.1%  BNP Paribas Easy II Global High Yield Opportunities UCITS ETF USD Dist
+  10. SMARTU.MI    +2.9%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+  11. SHC.PA       +2.5%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
   12. XDWS.MI      +1.9%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
   13. IPRP.AS      +1.8%  iShares European Property Yield UCITS ETF
   14. FBIE.MI      +1.7%  Fidelity EUR Corporate Bond Research Enhanced UCITS ETF Acc
   15. ESIH.L       +1.6%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
 
-== 3M  (universe median -2.9%) ==
+== 3M  (universe median -3.0%) ==
    1. DSP5.PA     +20.2%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
    2. HLT.PA      +19.6%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
    3. INR.PA      +18.6%  Amundi MSCI India Swap UCITS ETF EUR Acc
@@ -79,15 +79,15 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
    6. NRGW.PA     +38.6%  Amundi S&P Global Energy Carbon Reduced UCITS ETF DR EUR (A)
    7. COMO.PA     +32.8%  Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF Acc
    8. BTEC.SW     +30.1%  iShares Nasdaq US Biotechnology UCITS ETF
-   9. FEMI.MI     +29.5%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
-  10. STU.PA      +27.4%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
-  11. EMXC.PA     +26.8%  Amundi MSCI Emerging Ex China UCITS ETF Acc
-  12. AINF.AS     +26.4%  iShares AI Infrastructure UCITS ETF USD (Acc)
-  13. UTI.PA      +26.4%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
-  14. GRE.PA      +26.1%  Amundi MSCI Greece UCITS ETF Dist
+   9. STU.PA      +27.4%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
+  10. EMXC.PA     +26.8%  Amundi MSCI Emerging Ex China UCITS ETF Acc
+  11. AINF.AS     +26.4%  iShares AI Infrastructure UCITS ETF USD (Acc)
+  12. UTI.PA      +26.4%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
+  13. GRE.PA      +26.1%  Amundi MSCI Greece UCITS ETF Dist
+  14. FEMI.MI     +25.9%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
   15. CEC.PA      +25.6%  Amundi MSCI Eastern Europe Ex Russia UCITS ETF Acc
 
-== 3Y  (universe median +48.8%) ==
+== 3Y  (universe median +48.6%) ==
    1. LEVMIB.MI  +161.5%  Amundi FTSE MIB Daily (2x) Leveraged UCITS ETF Dist
    2. KRW.PA     +138.9%  Amundi MSCI Korea UCITS ETF Acc
    3. IKRA.AS    +137.8%  iShares MSCI Korea UCITS ETF (Dist)
@@ -104,7 +104,7 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
   14. XMK9.MI     +75.1%  Xtrackers MSCI Japan UCITS ETF 4C - EUR Hedged
   15. MIB.PA      +74.5%  Amundi FTSE MIB UCITS ETF Dist
 
-== YTD  (universe median +8.7%) ==
+== YTD  (universe median +8.6%) ==
    1. KRW.PA      +55.9%  Amundi MSCI Korea UCITS ETF Acc
    2. IKRA.AS     +55.4%  iShares MSCI Korea UCITS ETF (Dist)
    3. ARKG.MI     +54.8%  ARK Genomic Revolution UCITS ETF USD Accumulating
@@ -112,9 +112,9 @@ liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -
    5. STN.PA      +45.3%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
    6. NRGW.PA     +38.8%  Amundi S&P Global Energy Carbon Reduced UCITS ETF DR EUR (A)
    7. BTEC.SW     +30.6%  iShares Nasdaq US Biotechnology UCITS ETF
-   8. FEMI.MI     +29.0%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
-   9. COMO.PA     +28.0%  Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF Acc
-  10. AINF.AS     +26.3%  iShares AI Infrastructure UCITS ETF USD (Acc)
+   8. COMO.PA     +28.0%  Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF Acc
+   9. AINF.AS     +26.3%  iShares AI Infrastructure UCITS ETF USD (Acc)
+  10. FEMI.MI     +25.4%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
   11. GRE.PA      +24.9%  Amundi MSCI Greece UCITS ETF Dist
   12. XDWS.MI     +24.1%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
   13. EMXC.PA     +23.5%  Amundi MSCI Emerging Ex China UCITS ETF Acc
