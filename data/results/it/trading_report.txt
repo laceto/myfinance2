@@ -2,13 +2,11 @@
 ===============================================================================================
   ACTIONABLE TRADES: 2026-12-08 to 2026-12-11 (Last 4 Days)
 ===============================================================================================
- last_date   signal ticker     price      action  stop_loss  risk_pct
-2026-12-11 rtt_5020 AZM.MI 34.939999 ENTER SHORT  36.315712  3.937359
-2026-12-11 rtt_5020 BDB.MI 15.440000 ENTER SHORT  16.411428  6.291634
-2026-12-11 rtt_5020 DIS.MI  7.815000  ENTER LONG   7.340714  6.068918
-2026-12-11 rtt_5020 FUM.MI  2.810000   EXIT LONG   2.810000       NaN
-2026-12-11 rtt_5020 OVS.MI  5.740000 ENTER SHORT   6.030000  5.052266
-2026-12-11 rtt_5020 PWS.MI 14.800000  ENTER LONG  14.071429  4.922781
+ last_date   signal  ticker     price      action  stop_loss  risk_pct
+2026-12-11 rtt_5020  DBA.MI  4.170000 ENTER SHORT   4.334286  3.939707
+2026-12-11 rtt_5020  ENV.MI  4.420000 ENTER SHORT   4.622857  4.589528
+2026-12-11 rtt_5020 EXAI.MI  1.500000 ENTER SHORT   1.562857  4.190476
+2026-12-11 rtt_5020  SOL.MI 65.800003   EXIT LONG  62.871435       NaN
 
 ===============================================================================================
   LATEST STATUS FOR ACTIVE SIGNALS (2026-12-11)
