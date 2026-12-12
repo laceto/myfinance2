@@ -1,8 +1,8 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 144
+window: 1 month ago   events: 140
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 
--- 2026-12-11  (7 bull flips) --
+-- 2026-12-11  (11 bull flips) --
    AVIO.MI   -1->1    rsma_100150   marg=NaN  AVIO Electronic Technology
    AVIO.MI   -1->1    rsma_50100150 marg=NaN  AVIO Electronic Technology
    DIS.MI    -1->1    rbo_20        marg=NaN  D'AMICO Transportation
@@ -10,6 +10,10 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    LDO.MI    -1->1    rbo_150       marg=si   LEONARDO Electronic Technology
    LDO.MI    -1->1    rsma_50100    marg=si   LEONARDO Electronic Technology
    LDO.MI    -1->1    rsma_50100150 marg=si   LEONARDO Electronic Technology
+   LUVE.MI   -1->1    rsma_100150   marg=NaN  LUVE Producer Manufacturing
+   LUVE.MI   -1->1    rsma_50100150 marg=NaN  LUVE Producer Manufacturing
+   PIRC.MI   -1->1    rema_50100150 marg=NaN  PIRELLI & C Consumer Durables
+   TIT.MI    -1->1    rsma_50100150 marg=si   TELECOM ITALIA Communications
 
 -- 2026-12-10  (10 bull flips) --
    CALT.MI   -1->1    rbo_50        marg=NaN  CALTAGIRONE Non-Energy Minerals
@@ -177,15 +181,5 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
 -- 2026-11-12  (2 bull flips) --
    GHC.MI    -1->1    rema_50100150 marg=NaN  GAROFALO HEALTH CARE Health Services
    SRG.MI    -1->1    rsma_50100    marg=si   SNAM Utilities
-
--- 2026-11-11  (8 bull flips) --
-   CPR.MI    -1->1    rema_100150   marg=si   CAMPARI Consumer Non-Durables
-   CPR.MI    -1->1    rema_50100150 marg=si   CAMPARI Consumer Non-Durables
-   FM.MI     -1->1    rbo_50        marg=NaN  FIERA MILANO Commercial Services
-   FM.MI     0->1    rtt_5020      marg=NaN  FIERA MILANO Commercial Services
-   IOT.MI    -1->1    rbo_20        marg=NaN  SECO Electronic Technology
-   IOT.MI    0->1    rtt_5020      marg=NaN  SECO Electronic Technology
-   UCG.MI    -1->1    rema_50100    marg=si   UNICREDIT Finance
-   UCG.MI    -1->1    rema_50100150 marg=si   UNICREDIT Finance
 
 Most frequent flippers: TLS.MIx18, TIP.MIx7, CYB.MIx6, SL.MIx6, GHC.MIx5, ENAV.MIx5, COM.MIx5, AVIO.MIx5, DIS.MIx4, ENV.MIx4
