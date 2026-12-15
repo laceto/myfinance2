@@ -1,6 +1,20 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 140
+window: 1 month ago   events: 143
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-15  (12 bull flips) --
+   CALT.MI   -1->1    rema_50100    marg=NaN  CALTAGIRONE Non-Energy Minerals
+   ERG.MI    -1->1    rbo_150       marg=si   ERG Utilities
+   FPE.MI    -1->1    rbo_20        marg=NaN  FOPE Consumer Durables
+   FPE.MI    0->1    rtt_5020      marg=NaN  FOPE Consumer Durables
+   GPI.MI    -1->1    rema_50100150 marg=NaN  GPI Commercial Services
+   NDT.MI    -1->1    rbo_20        marg=NaN  NEODECORTECH Process Industries
+   NDT.MI    -1->0    rtt_5020      marg=NaN  NEODECORTECH Process Industries
+   PLN.MI    -1->1    rema_50100    marg=NaN  PLANETEL Communications
+   SOL.MI    -1->1    rsma_100150   marg=NaN  SOL Process Industries
+   SOL.MI    -1->1    rsma_50100150 marg=NaN  SOL Process Industries
+   UNI.MI    -1->1    rbo_50        marg=si   UNIPOL Finance
+   UNI.MI    0->1    rtt_5020      marg=si   UNIPOL Finance
 
 -- 2026-12-11  (11 bull flips) --
    AVIO.MI   -1->1    rsma_100150   marg=NaN  AVIO Electronic Technology
@@ -169,17 +183,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    TXT.MI    -1->1    rbo_20        marg=NaN  TXT E-SOLUTIONS Technology Services
    TXT.MI    -1->0    rtt_5020      marg=NaN  TXT E-SOLUTIONS Technology Services
 
--- 2026-11-13  (7 bull flips) --
-   DIS.MI    -1->1    rsma_100150   marg=NaN  D'AMICO Transportation
-   DIS.MI    -1->1    rsma_50100150 marg=NaN  D'AMICO Transportation
-   ENAV.MI   -1->1    rbo_150       marg=si   ENAV Transportation
-   FPE.MI    -1->1    rsma_50100    marg=NaN  FOPE Consumer Durables
-   FPE.MI    -1->1    rsma_50100150 marg=NaN  FOPE Consumer Durables
-   SRG.MI    -1->1    rema_50100    marg=si   SNAM Utilities
-   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
-
--- 2026-11-12  (2 bull flips) --
-   GHC.MI    -1->1    rema_50100150 marg=NaN  GAROFALO HEALTH CARE Health Services
-   SRG.MI    -1->1    rsma_50100    marg=si   SNAM Utilities
-
-Most frequent flippers: TLS.MIx18, TIP.MIx7, CYB.MIx6, SL.MIx6, GHC.MIx5, ENAV.MIx5, COM.MIx5, AVIO.MIx5, DIS.MIx4, ENV.MIx4
+Most frequent flippers: TLS.MIx17, TIP.MIx7, CYB.MIx6, SL.MIx6, COM.MIx5, AVIO.MIx5, CALT.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4

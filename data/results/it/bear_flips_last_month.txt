@@ -1,5 +1,5 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 54
+window: 1 month ago   events: 47
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
 
@@ -84,15 +84,4 @@ filter: marginabile=si only (short-sellable names)
    MAIRE.MI  1->-1   rsma_50100150 marg=si   MAIRE Industrial Services
    PRT.MI    1->-1   rbo_150       marg=si   ESPRINET Distribution Services
 
--- 2026-11-13  (3 bear flips) --
-   BC.MI     1->-1   rsma_50100150 marg=si   BRUNELLO CUCINELLI Consumer Non-Durables
-   ISP.MI    1->-1   rsma_50100    marg=si   INTESA SANPAOLO Finance
-   ISP.MI    1->-1   rsma_50100150 marg=si   INTESA SANPAOLO Finance
-
--- 2026-11-12  (4 bear flips) --
-   BC.MI     1->-1   rbo_20        marg=si   BRUNELLO CUCINELLI Consumer Non-Durables
-   BC.MI     1->0    rtt_5020      marg=si   BRUNELLO CUCINELLI Consumer Non-Durables
-   MONC.MI   1->-1   rbo_20        marg=si   MONCLER Consumer Non-Durables
-   MONC.MI   1->0    rtt_5020      marg=si   MONCLER Consumer Non-Durables
-
-Most frequent flippers: BC.MIx5, ISP.MIx5, MONC.MIx4, PRT.MIx4, BRE.MIx4, TRN.MIx4, ACE.MIx3, ANIM.MIx3, A2A.MIx3, MAIRE.MIx2
+Most frequent flippers: PRT.MIx4, BRE.MIx4, TRN.MIx4, ACE.MIx3, ISP.MIx3, ANIM.MIx3, A2A.MIx3, MAIRE.MIx2, MONC.MIx2, TGYM.MIx2
