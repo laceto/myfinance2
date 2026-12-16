@@ -1,20 +1,16 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-12-10 to 2026-12-15 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-12-11 to 2026-12-16 (Last 4 Days)
 ===============================================================================================
- last_date   signal ticker     price      action  stop_loss  risk_pct
-2026-12-15 rtt_5020 BRE.MI  9.740000  EXIT SHORT   9.892143       NaN
-2026-12-15 rtt_5020 BSS.MI  4.295000  EXIT SHORT   4.329285       NaN
-2026-12-15 rtt_5020 CFV.MI  1.930000  EXIT SHORT   2.020000       NaN
-2026-12-15 rtt_5020 DIB.MI  9.060000  EXIT SHORT   9.601429       NaN
-2026-12-15 rtt_5020 ENI.MI 22.745001 ENTER SHORT  23.856430  4.886477
-2026-12-15 rtt_5020 FPE.MI 70.000000  ENTER LONG  66.357143  5.204082
-2026-12-15 rtt_5020 NDT.MI  4.640000  EXIT SHORT   4.794286       NaN
-2026-12-15 rtt_5020 OLI.MI  1.324000  ENTER LONG   1.197429  9.559776
-2026-12-15 rtt_5020 SAB.MI 10.400000  EXIT SHORT  10.455714       NaN
-2026-12-15 rtt_5020 UNI.MI 26.110001  ENTER LONG  24.902857  4.623299
-2026-12-14 rtt_5020 TLS.MI  3.440000 ENTER SHORT   3.740000  8.720931
+ last_date   signal  ticker     price      action  stop_loss  risk_pct
+2026-12-16 rtt_5020   BC.MI 74.419998 ENTER SHORT  78.639997  5.670518
+2026-12-16 rtt_5020  CMB.MI 76.400002  EXIT SHORT  80.214286       NaN
+2026-12-16 rtt_5020  IGV.MI  1.752000 ENTER SHORT   1.839714  5.006520
+2026-12-16 rtt_5020  SFL.MI  2.058000   EXIT LONG   1.978286       NaN
+2026-12-16 rtt_5020  SRG.MI  5.910000   EXIT LONG   5.839714       NaN
+2026-12-15 rtt_5020 ESAU.MI  2.700000  EXIT SHORT   2.782857       NaN
+2026-12-14 rtt_5020  TLS.MI  3.440000 ENTER SHORT   3.740000  8.720931
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-15)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-16)
 ===============================================================================================
