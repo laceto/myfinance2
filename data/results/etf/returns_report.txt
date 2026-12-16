@@ -1,122 +1,122 @@
 ETF multi-timeframe return analysis — top out-performers
-universe: 268 ETFs   (returns: simple, cumulative, close-to-close)
-liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -> 268 of 536 ETFs; drop |1-day move| > 50% (split/re-denomination)
+universe: 266 ETFs   (returns: simple, cumulative, close-to-close)
+liquidity screen: median daily traded value >= 50,000 & active >= 80% over 90d -> 266 of 536 ETFs; drop |1-day move| > 50% (split/re-denomination)
 
-== 1W  (universe median -2.1%) ==
-   1. ELTC.AS     +10.7%  Bitwise Physical Litecoin ETP
-   2. BXX.PA       +5.5%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
-   3. XBRMIB.MI    +4.1%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
-   4. HYPE.SW      +3.5%  21shares Hyperliquid ETP
-   5. BSX.PA       +2.8%  Amundi EURO STOXX 50 Daily (-1x) Inverse UCITS ETF Acc
-   6. DSP5.PA      +2.7%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
-   7. MIDD.SW      +2.6%  iShares FTSE 250 UCITS ETF
-   8. SHC.PA       +2.2%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
-   9. AIGU.MI      +2.1%  BNP Paribas Easy II Global High Yield Opportunities UCITS ETF USD Dist
-  10. TELE.PA      +2.0%  Amundi STOXX Europe 600 Telecommunications UCITS ETF Acc
-  11. BERMIB.MI    +1.8%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
+== 1W  (universe median -2.7%) ==
+   1. ELTC.AS     +20.5%  Bitwise Physical Litecoin ETP
+   2. HYPE.SW      +7.7%  21shares Hyperliquid ETP
+   3. BXX.PA       +6.7%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
+   4. XBRMIB.MI    +4.3%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
+   5. DSP5.PA      +3.3%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
+   6. BSX.PA       +3.3%  Amundi EURO STOXX 50 Daily (-1x) Inverse UCITS ETF Acc
+   7. SHC.PA       +3.1%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
+   8. ARKI.MI      +2.6%  ARK Artificial Intelligence & Robotics UCITS ETF USD Accumulating
+   9. AIHU.MI      +2.4%  BNP Paribas Easy II US High Yield Opportunities UCITS ETF USD Dist
+  10. BERMIB.MI    +2.2%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
+  11. AIGU.MI      +2.1%  BNP Paribas Easy II Global High Yield Opportunities UCITS ETF USD Dist
   12. DHYE.AS      +1.5%  iShares USD High Yield Corporate Bond ESG SRI UCITS ETF USD (Acc)
-  13. INR.PA       +1.4%  Amundi MSCI India Swap UCITS ETF EUR Acc
-  14. SMARTU.MI    +1.3%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+  13. SMARTU.MI    +1.3%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+  14. TELE.PA      +1.2%  Amundi STOXX Europe 600 Telecommunications UCITS ETF Acc
   15. FXGB.L       +1.0%  First Trust FactorFX UCITS ETF GBP Hedged Acc
 
-== 1M  (universe median -4.1%) ==
-   1. BXX.PA      +11.9%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
-   2. XBRMIB.MI    +9.4%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
-   3. DSP5.PA      +8.7%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
-   4. INR.PA       +7.0%  Amundi MSCI India Swap UCITS ETF EUR Acc
-   5. BSX.PA       +6.1%  Amundi EURO STOXX 50 Daily (-1x) Inverse UCITS ETF Acc
-   6. BERMIB.MI    +4.6%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
+== 1M  (universe median -4.3%) ==
+   1. BXX.PA      +11.8%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
+   2. XBRMIB.MI    +8.3%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
+   3. DSP5.PA      +8.0%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
+   4. BSX.PA       +6.0%  Amundi EURO STOXX 50 Daily (-1x) Inverse UCITS ETF Acc
+   5. INR.PA       +5.7%  Amundi MSCI India Swap UCITS ETF EUR Acc
+   6. BERMIB.MI    +4.5%  Amundi FTSE MIB Daily (-1x) Inverse UCITS ETF Acc
    7. AIGU.MI      +4.1%  BNP Paribas Easy II Global High Yield Opportunities UCITS ETF USD Dist
-   8. BTEC.SW      +3.9%  iShares Nasdaq US Biotechnology UCITS ETF
-   9. SMARTU.MI    +3.1%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
-  10. SHC.PA       +2.9%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
-  11. DHYE.AS      +2.1%  iShares USD High Yield Corporate Bond ESG SRI UCITS ETF USD (Acc)
-  12. FXGB.L       +1.9%  First Trust FactorFX UCITS ETF GBP Hedged Acc
-  13. SEUGB.MI     +1.9%  BNP Paribas Easy ESG Enhanced EUR Government Bond UCITS ETF Acc
-  14. IPRP.AS      +1.8%  iShares European Property Yield UCITS ETF
-  15. TELE.PA      +1.5%  Amundi STOXX Europe 600 Telecommunications UCITS ETF Acc
+   8. AIHU.MI      +3.9%  BNP Paribas Easy II US High Yield Opportunities UCITS ETF USD Dist
+   9. SHC.PA       +3.6%  Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc
+  10. BTEC.SW      +3.5%  iShares Nasdaq US Biotechnology UCITS ETF
+  11. ARKI.MI      +3.0%  ARK Artificial Intelligence & Robotics UCITS ETF USD Accumulating
+  12. ARKG.MI      +2.9%  ARK Genomic Revolution UCITS ETF USD Accumulating
+  13. SMARTU.MI    +2.9%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+  14. DHYE.AS      +2.5%  iShares USD High Yield Corporate Bond ESG SRI UCITS ETF USD (Acc)
+  15. FXGB.L       +1.9%  First Trust FactorFX UCITS ETF GBP Hedged Acc
 
-== 3M  (universe median -2.2%) ==
-   1. INR.PA      +21.6%  Amundi MSCI India Swap UCITS ETF EUR Acc
-   2. DSP5.PA     +18.5%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
-   3. HLT.PA      +16.2%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
-   4. XDWS.MI     +14.7%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
-   5. XUHC.SW     +14.0%  Xtrackers MSCI USA Health Care UCITS ETF 1D
-   6. HLTW.PA     +13.6%  Amundi MSCI World Health Care UCITS ETF EUR Acc
-   7. ESIH.L      +13.5%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
-   8. STU.PA      +12.4%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
-   9. UTI.PA      +12.1%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
-  10. XDWU.MI     +11.2%  Xtrackers MSCI World Utilities UCITS ETF 1C
-  11. UTIW.MI     +10.5%  Amundi S&P Global Utilities ESG UCITS ETF DR EUR (A)
-  12. SMARTU.MI    +8.7%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
-  13. BTEC.SW      +8.7%  iShares Nasdaq US Biotechnology UCITS ETF
-  14. XDEB.MI      +8.0%  Xtrackers MSCI World Minimum Volatility UCITS ETF 1C
-  15. LYHLTW.SW    +7.8%  Amundi MSCI World Health Care UCITS ETF USD Acc
+== 3M  (universe median -3.2%) ==
+   1. INR.PA      +20.5%  Amundi MSCI India Swap UCITS ETF EUR Acc
+   2. DSP5.PA     +20.0%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
+   3. HLT.PA      +15.5%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
+   4. XDWS.MI     +13.7%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
+   5. ESIH.L      +13.2%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
+   6. HLTW.PA     +12.8%  Amundi MSCI World Health Care UCITS ETF EUR Acc
+   7. XUHC.SW     +12.8%  Xtrackers MSCI USA Health Care UCITS ETF 1D
+   8. XBRMIB.MI    +9.7%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
+   9. XDWU.MI      +9.2%  Xtrackers MSCI World Utilities UCITS ETF 1C
+  10. STU.PA       +9.2%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
+  11. UTIW.MI      +8.9%  Amundi S&P Global Utilities ESG UCITS ETF DR EUR (A)
+  12. UTI.PA       +8.8%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
+  13. SMARTU.MI    +8.6%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+  14. BXX.PA       +8.6%  Amundi EURO STOXX 50 Daily (-2x) Inverse UCITS ETF Acc
+  15. BTEC.SW      +7.8%  iShares Nasdaq US Biotechnology UCITS ETF
 
-== 6M  (universe median -1.5%) ==
-   1. ARKG.MI     +27.5%  ARK Genomic Revolution UCITS ETF USD Accumulating
-   2. BTEC.SW     +25.3%  iShares Nasdaq US Biotechnology UCITS ETF
-   3. DSP5.PA     +25.1%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
-   4. HLTW.PA     +22.6%  Amundi MSCI World Health Care UCITS ETF EUR Acc
-   5. INR.PA      +16.7%  Amundi MSCI India Swap UCITS ETF EUR Acc
-   6. HLT.PA      +15.7%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
-   7. SXLE.AS     +15.4%  State Street SPDR S&P U.S. Energy Select Sector UCITS ETF USD
-   8. LYHLTW.SW   +14.8%  Amundi MSCI World Health Care UCITS ETF USD Acc
-   9. XDWS.MI     +13.6%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
-  10. XDEB.MI     +13.3%  Xtrackers MSCI World Minimum Volatility UCITS ETF 1C
-  11. ESIH.L      +12.3%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
-  12. STN.PA      +11.7%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
-  13. XBRMIB.MI   +11.0%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
-  14. CD9.PA      +10.6%  Amundi MSCI Europe High Dividend Factor UCITS ETF EUR (C)
-  15. SMARTU.MI   +10.4%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+== 6M  (universe median -2.2%) ==
+   1. ARKG.MI     +25.1%  ARK Genomic Revolution UCITS ETF USD Accumulating
+   2. DSP5.PA     +25.0%  Amundi MSCI USA Daily (-1x) Inverse UCITS ETF Acc
+   3. BTEC.SW     +23.2%  iShares Nasdaq US Biotechnology UCITS ETF
+   4. HLTW.PA     +22.0%  Amundi MSCI World Health Care UCITS ETF EUR Acc
+   5. INR.PA      +15.1%  Amundi MSCI India Swap UCITS ETF EUR Acc
+   6. HLT.PA      +13.9%  Amundi STOXX Europe 600 Healthcare UCITS ETF Acc
+   7. XDWS.MI     +13.8%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
+   8. SXLE.AS     +13.7%  State Street SPDR S&P U.S. Energy Select Sector UCITS ETF USD
+   9. XDEB.MI     +13.0%  Xtrackers MSCI World Minimum Volatility UCITS ETF 1C
+  10. XBRMIB.MI   +11.7%  Amundi FTSE MIB Daily (-2x) Inverse UCITS ETF Acc
+  11. STN.PA      +11.4%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
+  12. ESIH.L      +10.7%  iShares MSCI Europe Health Care Sector UCITS ETF EUR (Acc)
+  13. SMARTU.MI   +10.2%  Amundi Smart Overnight Return UCITS ETF USD Hedged Acc
+  14. MIDD.SW     +10.1%  iShares FTSE 250 UCITS ETF
+  15. CD9.PA      +10.0%  Amundi MSCI Europe High Dividend Factor UCITS ETF EUR (C)
 
-== 1Y  (universe median +9.8%) ==
-   1. KRW.PA      +62.1%  Amundi MSCI Korea UCITS ETF Acc
-   2. IKRA.AS     +61.7%  iShares MSCI Korea UCITS ETF (Dist)
-   3. ARKG.MI     +50.4%  ARK Genomic Revolution UCITS ETF USD Accumulating
-   4. SXLE.AS     +44.9%  State Street SPDR S&P U.S. Energy Select Sector UCITS ETF USD
-   5. STN.PA      +43.2%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
-   6. NRGW.PA     +36.1%  Amundi S&P Global Energy Carbon Reduced UCITS ETF DR EUR (A)
-   7. COMO.PA     +33.4%  Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF Acc
-   8. BTEC.SW     +30.2%  iShares Nasdaq US Biotechnology UCITS ETF
-   9. AINF.AS     +28.3%  iShares AI Infrastructure UCITS ETF USD (Acc)
-  10. EMXC.PA     +26.6%  Amundi MSCI Emerging Ex China UCITS ETF Acc
-  11. STU.PA      +25.9%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
-  12. FEMI.MI     +25.1%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
-  13. UTI.PA      +25.1%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
-  14. EJAPU.PA    +24.6%  BNP Paribas Easy MSCI Japan Min TE UCITS ETF USD
-  15. XDWS.MI     +23.0%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
+== 1Y  (universe median +9.9%) ==
+   1. KRW.PA      +67.6%  Amundi MSCI Korea UCITS ETF Acc
+   2. IKRA.AS     +66.3%  iShares MSCI Korea UCITS ETF (Dist)
+   3. ARKG.MI     +57.2%  ARK Genomic Revolution UCITS ETF USD Accumulating
+   4. SXLE.AS     +45.7%  State Street SPDR S&P U.S. Energy Select Sector UCITS ETF USD
+   5. STN.PA      +45.2%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
+   6. NRGW.PA     +36.9%  Amundi S&P Global Energy Carbon Reduced UCITS ETF DR EUR (A)
+   7. COMO.PA     +33.8%  Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF Acc
+   8. AINF.AS     +32.2%  iShares AI Infrastructure UCITS ETF USD (Acc)
+   9. BTEC.SW     +31.6%  iShares Nasdaq US Biotechnology UCITS ETF
+  10. EMXC.PA     +29.3%  Amundi MSCI Emerging Ex China UCITS ETF Acc
+  11. FEMI.MI     +27.6%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
+  12. STU.PA      +24.8%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
+  13. UTI.PA      +23.9%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
+  14. CEC.PA      +23.4%  Amundi MSCI Eastern Europe Ex Russia UCITS ETF Acc
+  15. EJAPU.PA    +22.9%  BNP Paribas Easy MSCI Japan Min TE UCITS ETF USD
 
-== 3Y  (universe median +46.4%) ==
-   1. LEVMIB.MI  +162.7%  Amundi FTSE MIB Daily (2x) Leveraged UCITS ETF Dist
-   2. KRW.PA     +127.0%  Amundi MSCI Korea UCITS ETF Acc
-   3. IKRA.AS    +126.3%  iShares MSCI Korea UCITS ETF (Dist)
-   4. GRE.PA     +109.6%  Amundi MSCI Greece UCITS ETF Dist
-   5. STZ.PA     +102.4%  State Street SPDR MSCI Europe Financials UCITS ETF EUR
-   6. CL2.PA      +96.9%  Amundi MSCI USA Daily (2x) Leveraged UCITS ETF Acc
-   7. CEC.PA      +95.4%  Amundi MSCI Eastern Europe Ex Russia UCITS ETF Acc
+== 3Y  (universe median +44.9%) ==
+   1. LEVMIB.MI  +161.8%  Amundi FTSE MIB Daily (2x) Leveraged UCITS ETF Dist
+   2. KRW.PA     +128.6%  Amundi MSCI Korea UCITS ETF Acc
+   3. IKRA.AS    +127.1%  iShares MSCI Korea UCITS ETF (Dist)
+   4. GRE.PA     +111.2%  Amundi MSCI Greece UCITS ETF Dist
+   5. STZ.PA     +100.3%  State Street SPDR MSCI Europe Financials UCITS ETF EUR
+   6. CL2.PA      +96.2%  Amundi MSCI USA Daily (2x) Leveraged UCITS ETF Acc
+   7. CEC.PA      +94.3%  Amundi MSCI Eastern Europe Ex Russia UCITS ETF Acc
    8. TPHU.PA     +91.1%  Amundi Japan Topix UCITS ETF Daily Hedged USD
-   9. LVD.PA      +82.7%  Amundi LevDax Daily (2x) leveraged UCITS ETF Acc
-  10. GOLD.AS     +80.9%  Amundi Physical Gold ETC (C)
-  11. TPXH.PA     +80.1%  Amundi Japan Topix UCITS ETF Daily Hedged EUR (C)
-  12. BTEC.SW     +78.9%  iShares Nasdaq US Biotechnology UCITS ETF
-  13. XMK9.MI     +78.8%  Xtrackers MSCI Japan UCITS ETF 4C - EUR Hedged
-  14. JPNH.PA     +78.2%  Amundi Japan TOPIX II UCITS ETF EUR Hedged Dist
-  15. JPNY.PA     +75.4%  Amundi JPX Nikkei 400 UCITS ETF JPY
+   9. LVD.PA      +80.6%  Amundi LevDax Daily (2x) leveraged UCITS ETF Acc
+  10. GOLD.AS     +79.3%  Amundi Physical Gold ETC (C)
+  11. BTEC.SW     +78.9%  iShares Nasdaq US Biotechnology UCITS ETF
+  12. TPXH.PA     +78.9%  Amundi Japan Topix UCITS ETF Daily Hedged EUR (C)
+  13. XMK9.MI     +77.2%  Xtrackers MSCI Japan UCITS ETF 4C - EUR Hedged
+  14. JPNH.PA     +76.7%  Amundi Japan TOPIX II UCITS ETF EUR Hedged Dist
+  15. MIB.PA      +74.4%  Amundi FTSE MIB UCITS ETF Dist
 
-== YTD  (universe median +8.5%) ==
-   1. ARKG.MI     +56.0%  ARK Genomic Revolution UCITS ETF USD Accumulating
-   2. KRW.PA      +50.2%  Amundi MSCI Korea UCITS ETF Acc
-   3. IKRA.AS     +49.7%  iShares MSCI Korea UCITS ETF (Dist)
-   4. SXLE.AS     +43.2%  State Street SPDR S&P U.S. Energy Select Sector UCITS ETF USD
-   5. STN.PA      +41.3%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
-   6. NRGW.PA     +34.3%  Amundi S&P Global Energy Carbon Reduced UCITS ETF DR EUR (A)
+== YTD  (universe median +8.2%) ==
+   1. ARKG.MI     +58.6%  ARK Genomic Revolution UCITS ETF USD Accumulating
+   2. KRW.PA      +51.2%  Amundi MSCI Korea UCITS ETF Acc
+   3. IKRA.AS     +50.2%  iShares MSCI Korea UCITS ETF (Dist)
+   4. SXLE.AS     +40.8%  State Street SPDR S&P U.S. Energy Select Sector UCITS ETF USD
+   5. STN.PA      +39.7%  State Street SPDR MSCI Europe Energy UCITS ETF EUR
+   6. NRGW.PA     +32.5%  Amundi S&P Global Energy Carbon Reduced UCITS ETF DR EUR (A)
    7. BTEC.SW     +30.8%  iShares Nasdaq US Biotechnology UCITS ETF
-   8. COMO.PA     +26.8%  Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF Acc
-   9. AINF.AS     +25.5%  iShares AI Infrastructure UCITS ETF USD (Acc)
-  10. EJAPU.PA    +24.6%  BNP Paribas Easy MSCI Japan Min TE UCITS ETF USD
-  11. FEMI.MI     +24.0%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
-  12. STU.PA      +23.8%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
-  13. XDWS.MI     +23.8%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
-  14. UTI.PA      +22.8%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
-  15. EMXC.PA     +22.6%  Amundi MSCI Emerging Ex China UCITS ETF Acc
+   8. AINF.AS     +27.4%  iShares AI Infrastructure UCITS ETF USD (Acc)
+   9. COMO.PA     +26.2%  Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF Acc
+  10. FEMI.MI     +24.0%  Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD
+  11. EMXC.PA     +23.1%  Amundi MSCI Emerging Ex China UCITS ETF Acc
+  12. EJAPU.PA    +22.9%  BNP Paribas Easy MSCI Japan Min TE UCITS ETF USD
+  13. XDWS.MI     +22.7%  Xtrackers MSCI World Consumer Staples UCITS ETF 1C
+  14. STU.PA      +22.3%  State Street SPDR MSCI Europe Utilities UCITS ETF EUR
+  15. UTI.PA      +21.0%  Amundi STOXX Europe 600 Utilities UCITS ETF Acc
