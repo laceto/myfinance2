@@ -1,7 +1,14 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 47
+window: 1 month ago   events: 52
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
+
+-- 2026-12-16  (5 bear flips) --
+   BAMI.MI   1->-1   rsma_100150   marg=si   BANCO BPM Finance
+   BC.MI     1->-1   rbo_50        marg=si   BRUNELLO CUCINELLI Consumer Non-Durables
+   BC.MI     0->-1   rtt_5020      marg=si   BRUNELLO CUCINELLI Consumer Non-Durables
+   SRG.MI    1->-1   rbo_20        marg=si   SNAM Utilities
+   SRG.MI    1->0    rtt_5020      marg=si   SNAM Utilities
 
 -- 2026-12-11  (4 bear flips) --
    BAMI.MI   1->-1   rema_100150   marg=si   BANCO BPM Finance
@@ -84,4 +91,4 @@ filter: marginabile=si only (short-sellable names)
    MAIRE.MI  1->-1   rsma_50100150 marg=si   MAIRE Industrial Services
    PRT.MI    1->-1   rbo_150       marg=si   ESPRINET Distribution Services
 
-Most frequent flippers: PRT.MIx4, BRE.MIx4, TRN.MIx4, ACE.MIx3, ISP.MIx3, ANIM.MIx3, A2A.MIx3, MAIRE.MIx2, MONC.MIx2, TGYM.MIx2
+Most frequent flippers: PRT.MIx4, BRE.MIx4, TRN.MIx4, BC.MIx4, ACE.MIx3, ISP.MIx3, ANIM.MIx3, A2A.MIx3, MAIRE.MIx2, MONC.MIx2

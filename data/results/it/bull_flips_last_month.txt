@@ -1,6 +1,11 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 143
+window: 1 month ago   events: 146
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-16  (3 bull flips) --
+   BPE.MI    -1->1    rema_50100150 marg=si   BPER BANCA Finance
+   COM.MI    -1->1    rema_50100    marg=NaN  COMER INDUSTRIES Producer Manufacturing
+   PLN.MI    -1->1    rema_50100    marg=NaN  PLANETEL Communications
 
 -- 2026-12-15  (12 bull flips) --
    CALT.MI   -1->1    rema_50100    marg=NaN  CALTAGIRONE Non-Energy Minerals
@@ -183,4 +188,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    TXT.MI    -1->1    rbo_20        marg=NaN  TXT E-SOLUTIONS Technology Services
    TXT.MI    -1->0    rtt_5020      marg=NaN  TXT E-SOLUTIONS Technology Services
 
-Most frequent flippers: TLS.MIx17, TIP.MIx7, CYB.MIx6, SL.MIx6, COM.MIx5, AVIO.MIx5, CALT.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4
+Most frequent flippers: TLS.MIx17, TIP.MIx7, CYB.MIx6, SL.MIx6, COM.MIx6, AVIO.MIx5, CALT.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4
