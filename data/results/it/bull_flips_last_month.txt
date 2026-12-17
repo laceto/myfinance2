@@ -1,10 +1,18 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 146
+window: 1 month ago   events: 154
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 
--- 2026-12-16  (3 bull flips) --
+-- 2026-12-16  (11 bull flips) --
+   ASC.MI    -1->1    rbo_20        marg=NaN  ASCOPIAVE Utilities
+   ASC.MI    0->1    rtt_5020      marg=NaN  ASCOPIAVE Utilities
    BPE.MI    -1->1    rema_50100150 marg=si   BPER BANCA Finance
    COM.MI    -1->1    rema_50100    marg=NaN  COMER INDUSTRIES Producer Manufacturing
+   DLG.MI    -1->1    rbo_20        marg=NaN  DE'LONGHI Consumer Durables
+   DLG.MI    0->1    rtt_5020      marg=NaN  DE'LONGHI Consumer Durables
+   FM.MI     -1->1    rbo_20        marg=NaN  FIERA MILANO Commercial Services
+   FM.MI     0->1    rtt_5020      marg=NaN  FIERA MILANO Commercial Services
+   PIRC.MI   -1->1    rbo_20        marg=NaN  PIRELLI & C Consumer Durables
+   PIRC.MI   -1->0    rtt_5020      marg=NaN  PIRELLI & C Consumer Durables
    PLN.MI    -1->1    rema_50100    marg=NaN  PLANETEL Communications
 
 -- 2026-12-15  (12 bull flips) --
