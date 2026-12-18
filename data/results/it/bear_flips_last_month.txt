@@ -1,7 +1,14 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 54
+window: 1 month ago   events: 55
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
+
+-- 2026-12-17  (5 bear flips) --
+   BC.MI     1->-1   rema_50100    marg=si   BRUNELLO CUCINELLI Consumer Non-Durables
+   IG.MI     1->-1   rbo_20        marg=si   ITALGAS Utilities
+   IG.MI     1->0    rtt_5020      marg=si   ITALGAS Utilities
+   MARR.MI   1->-1   rbo_20        marg=si   MARR Distribution Services
+   MARR.MI   1->0    rtt_5020      marg=si   MARR Distribution Services
 
 -- 2026-12-16  (7 bear flips) --
    ANIM.MI   1->-1   rsma_50100    marg=si   ANIMA HOLDING Finance
@@ -87,10 +94,4 @@ filter: marginabile=si only (short-sellable names)
    MONC.MI   0->-1   rtt_5020      marg=si   MONCLER Consumer Non-Durables
    TGYM.MI   1->-1   rsma_50100150 marg=si   TECHNOGYM Consumer Durables
 
--- 2026-11-16  (4 bear flips) --
-   ACE.MI    1->-1   rbo_20        marg=si   ACEA Utilities
-   ACE.MI    1->0    rtt_5020      marg=si   ACEA Utilities
-   MAIRE.MI  1->-1   rsma_50100150 marg=si   MAIRE Industrial Services
-   PRT.MI    1->-1   rbo_150       marg=si   ESPRINET Distribution Services
-
-Most frequent flippers: ANIM.MIx5, PRT.MIx4, BRE.MIx4, TRN.MIx4, BC.MIx4, ACE.MIx3, ISP.MIx3, A2A.MIx3, MAIRE.MIx2, MONC.MIx2
+Most frequent flippers: ANIM.MIx5, BC.MIx5, BRE.MIx4, IG.MIx4, TRN.MIx4, PRT.MIx3, ISP.MIx3, A2A.MIx3, MONC.MIx2, TGYM.MIx2

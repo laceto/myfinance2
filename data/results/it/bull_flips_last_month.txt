@@ -1,6 +1,10 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 154
+window: 1 month ago   events: 147
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-17  (2 bull flips) --
+   PMT.MI    -1->1    rsma_50100150 marg=NaN  PROMOTICA Commercial Services
+   POPR.MI   -1->1    rema_50100150 marg=NaN  POLIGRAFICI PRINTING Consumer Services
 
 -- 2026-12-16  (11 bull flips) --
    ASC.MI    -1->1    rbo_20        marg=NaN  ASCOPIAVE Utilities
@@ -185,15 +189,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    SL.MI     -1->1    rema_50100    marg=NaN  SANLORENZO Consumer Durables
    TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
 
--- 2026-11-16  (9 bull flips) --
-   CMB.MI    -1->1    rema_50100150 marg=NaN  CEMBRE Electronic Technology
-   CYB.MI    -1->1    rbo_20        marg=NaN  CYBEROO Technology Services
-   CYB.MI    -1->1    rbo_50        marg=NaN  CYBEROO Technology Services
-   CYB.MI    -1->1    rtt_5020      marg=NaN  CYBEROO Technology Services
-   ELN.MI    -1->1    rbo_20        marg=NaN  EL.EN Health Technology
-   ELN.MI    0->1    rtt_5020      marg=NaN  EL.EN Health Technology
-   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
-   TXT.MI    -1->1    rbo_20        marg=NaN  TXT E-SOLUTIONS Technology Services
-   TXT.MI    -1->0    rtt_5020      marg=NaN  TXT E-SOLUTIONS Technology Services
-
-Most frequent flippers: TLS.MIx17, TIP.MIx7, CYB.MIx6, SL.MIx6, COM.MIx6, AVIO.MIx5, CALT.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4
+Most frequent flippers: TLS.MIx16, TIP.MIx7, SL.MIx6, COM.MIx6, AVIO.MIx5, CALT.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4, BO.MIx4
