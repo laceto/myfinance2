@@ -1,18 +1,24 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-12-11 to 2026-12-16 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-12-14 to 2026-12-17 (Last 4 Days)
 ===============================================================================================
- last_date   signal  ticker     price      action  stop_loss  risk_pct
-2026-12-16 rtt_5020  A2A.MI  2.193000  EXIT SHORT   2.254714       NaN
-2026-12-16 rtt_5020  ASC.MI  2.820000  ENTER LONG   2.713571  3.774065
-2026-12-16 rtt_5020 BAMI.MI 13.330000  EXIT SHORT  13.845714       NaN
-2026-12-16 rtt_5020  CBB.MI  0.616000  EXIT SHORT   0.650286       NaN
-2026-12-16 rtt_5020  DIA.MI 77.040001  ENTER LONG  73.945714  4.016468
-2026-12-16 rtt_5020  DLG.MI 46.520000  ENTER LONG  44.528572  4.280800
-2026-12-16 rtt_5020   FM.MI  7.070000  ENTER LONG   6.678572  5.536469
-2026-12-16 rtt_5020 PIRC.MI  6.260000  EXIT SHORT   6.445000       NaN
-2026-12-14 rtt_5020  TLS.MI  3.440000 ENTER SHORT   3.740000  8.720931
+ last_date   signal  ticker       price      action   stop_loss  risk_pct
+2026-12-17 rtt_5020 CALT.MI    9.300000   EXIT LONG    8.807143       NaN
+2026-12-17 rtt_5020  CDG.MI    3.720000   EXIT LONG    3.594286       NaN
+2026-12-17 rtt_5020 CELL.MI    2.440000 ENTER SHORT    2.515714  3.103041
+2026-12-17 rtt_5020  CEM.MI   15.550000   EXIT LONG   14.575714       NaN
+2026-12-17 rtt_5020  DOX.MI    3.320000  EXIT SHORT    3.308571       NaN
+2026-12-17 rtt_5020  FNM.MI    0.409500   EXIT LONG    0.388071       NaN
+2026-12-17 rtt_5020  GSP.MI    6.840000   EXIT LONG    6.352857       NaN
+2026-12-17 rtt_5020   IG.MI    8.938000   EXIT LONG    8.575714       NaN
+2026-12-17 rtt_5020  IOT.MI    4.400000   EXIT LONG    4.426429       NaN
+2026-12-17 rtt_5020  LLY.DE 1232.800049   EXIT LONG 1199.000017       NaN
+2026-12-17 rtt_5020 MARR.MI    5.170000   EXIT LONG    4.944286       NaN
+2026-12-17 rtt_5020  NDT.MI    4.540000 ENTER SHORT    4.640000  2.202643
+2026-12-17 rtt_5020  TIP.MI    9.220000   EXIT LONG    8.661428       NaN
+2026-12-17 rtt_5020  TSL.MI    0.059200 ENTER SHORT    0.063343  6.998074
+2026-12-17 rtt_5020 WIIT.MI   23.700001  EXIT SHORT   23.635714       NaN
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-16)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-17)
 ===============================================================================================
