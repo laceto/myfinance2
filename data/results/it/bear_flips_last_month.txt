@@ -1,7 +1,11 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 55
+window: 1 month ago   events: 54
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
+
+-- 2026-12-18  (2 bear flips) --
+   A2A.MI    1->-1   rbo_20        marg=si   A2A Utilities
+   A2A.MI    0->-1   rtt_5020      marg=si   A2A Utilities
 
 -- 2026-12-17  (5 bear flips) --
    BC.MI     1->-1   rema_50100    marg=si   BRUNELLO CUCINELLI Consumer Non-Durables
@@ -89,9 +93,4 @@ filter: marginabile=si only (short-sellable names)
    BRE.MI    1->-1   rbo_50        marg=si   BREMBO Producer Manufacturing
    BRE.MI    0->-1   rtt_5020      marg=si   BREMBO Producer Manufacturing
 
--- 2026-11-17  (3 bear flips) --
-   MONC.MI   1->-1   rbo_50        marg=si   MONCLER Consumer Non-Durables
-   MONC.MI   0->-1   rtt_5020      marg=si   MONCLER Consumer Non-Durables
-   TGYM.MI   1->-1   rsma_50100150 marg=si   TECHNOGYM Consumer Durables
-
-Most frequent flippers: ANIM.MIx5, BC.MIx5, BRE.MIx4, IG.MIx4, TRN.MIx4, PRT.MIx3, ISP.MIx3, A2A.MIx3, MONC.MIx2, TGYM.MIx2
+Most frequent flippers: ANIM.MIx5, A2A.MIx5, BC.MIx5, BRE.MIx4, IG.MIx4, TRN.MIx4, PRT.MIx3, ISP.MIx3, IRE.MIx2, BGN.MIx2

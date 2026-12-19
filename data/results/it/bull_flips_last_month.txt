@@ -1,6 +1,9 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 147
+window: 1 month ago   events: 141
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-18  (1 bull flips) --
+   PIRC.MI   -1->1    rema_50100150 marg=NaN  PIRELLI & C Consumer Durables
 
 -- 2026-12-17  (2 bull flips) --
    PMT.MI    -1->1    rsma_50100150 marg=NaN  PROMOTICA Commercial Services
@@ -180,13 +183,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    POPR.MI   -1->1    rema_50100150 marg=NaN  POLIGRAFICI PRINTING Consumer Services
    TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
 
--- 2026-11-17  (7 bull flips) --
-   BDB.MI    -1->1    rbo_20        marg=NaN  BCO DESIO BRIANZA Finance
-   BDB.MI    -1->0    rtt_5020      marg=NaN  BCO DESIO BRIANZA Finance
-   COM.MI    -1->1    rsma_50100150 marg=NaN  COMER INDUSTRIES Producer Manufacturing
-   CYB.MI    -1->1    rema_50100    marg=NaN  CYBEROO Technology Services
-   PST.MI    -1->1    rema_50100150 marg=si   POSTE ITALIANE Finance
-   SL.MI     -1->1    rema_50100    marg=NaN  SANLORENZO Consumer Durables
-   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
-
-Most frequent flippers: TLS.MIx16, TIP.MIx7, SL.MIx6, COM.MIx6, AVIO.MIx5, CALT.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4, BO.MIx4
+Most frequent flippers: TLS.MIx15, TIP.MIx7, AVIO.MIx5, CALT.MIx5, SL.MIx5, COM.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4, BO.MIx4
