@@ -1,6 +1,14 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 141
+window: 1 month ago   events: 128
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-21  (6 bull flips) --
+   LDO.MI    -1->1    rema_100150   marg=si   LEONARDO Electronic Technology
+   LDO.MI    -1->1    rema_50100150 marg=si   LEONARDO Electronic Technology
+   MAIRE.MI  -1->1    rema_100150   marg=si   MAIRE Industrial Services
+   MAIRE.MI  -1->1    rema_50100150 marg=si   MAIRE Industrial Services
+   SOM.MI    -1->1    rbo_20        marg=NaN  SOMEC Consumer Durables
+   SOM.MI    0->1    rtt_5020      marg=NaN  SOMEC Consumer Durables
 
 -- 2026-12-18  (1 bull flips) --
    PIRC.MI   -1->1    rema_50100150 marg=NaN  PIRELLI & C Consumer Durables
@@ -158,29 +166,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
    SFT.MI    0->1    rtt_5020      marg=NaN  SOFTLAB Technology Services
    TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
 
--- 2026-11-20  (6 bull flips) --
-   BFG.MI    -1->1    rbo_20        marg=NaN  B.F Process Industries
-   BFG.MI    0->1    rtt_5020      marg=NaN  B.F Process Industries
-   ERG.MI    -1->1    rema_50100    marg=si   ERG Utilities
-   OVS.MI    -1->1    rsma_50100    marg=si   OVS Retail Trade
-   OVS.MI    -1->1    rsma_50100150 marg=si   OVS Retail Trade
-   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
-
--- 2026-11-19  (6 bull flips) --
-   CMB.MI    -1->1    rsma_50100150 marg=NaN  CEMBRE Electronic Technology
-   ERG.MI    -1->1    rbo_20        marg=si   ERG Utilities
-   ERG.MI    0->1    rtt_5020      marg=si   ERG Utilities
-   TIP.MI    -1->1    rbo_20        marg=NaN  TAMBURI Finance
-   TIP.MI    -1->0    rtt_5020      marg=NaN  TAMBURI Finance
-   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
-
--- 2026-11-18  (7 bull flips) --
-   AVIO.MI   -1->1    rema_50100    marg=NaN  AVIO Electronic Technology
-   CY4.MI    -1->1    rbo_20        marg=NaN  CY4GATE Technology Services
-   CY4.MI    0->1    rtt_5020      marg=NaN  CY4GATE Technology Services
-   ENV.MI    -1->1    rsma_100150   marg=NaN  ENERVIT Health Technology
-   ENV.MI    -1->1    rsma_50100150 marg=NaN  ENERVIT Health Technology
-   POPR.MI   -1->1    rema_50100150 marg=NaN  POLIGRAFICI PRINTING Consumer Services
-   TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
-
-Most frequent flippers: TLS.MIx15, TIP.MIx7, AVIO.MIx5, CALT.MIx5, SL.MIx5, COM.MIx5, ENV.MIx4, ERG.MIx4, SFT.MIx4, BO.MIx4
+Most frequent flippers: TLS.MIx12, CALT.MIx5, SL.MIx5, TIP.MIx5, COM.MIx5, LDO.MIx5, SFT.MIx4, BO.MIx4, GHC.MIx4, ENAV.MIx4
