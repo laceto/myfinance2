@@ -1,24 +1,18 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-12-18 to 2026-12-23 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-12-21 to 2026-12-28 (Last 4 Days)
 ===============================================================================================
- last_date   signal   ticker     price      action  stop_loss  risk_pct
-2026-12-23 rtt_5020 AEDES.MI  0.818000 ENTER SHORT   0.898571  9.849806
-2026-12-23 rtt_5020   AMB.MI  0.398000   EXIT LONG   0.388857       NaN
-2026-12-23 rtt_5020   CFV.MI  1.920000 ENTER SHORT   1.984286  3.348215
-2026-12-23 rtt_5020   CLI.MI  3.830000   EXIT LONG   3.735714       NaN
-2026-12-23 rtt_5020   CYB.MI  1.480000   EXIT LONG   1.620000       NaN
-2026-12-23 rtt_5020   DIB.MI  9.150000 ENTER SHORT   9.542857  4.293519
-2026-12-23 rtt_5020   ECK.MI  3.160000  EXIT SHORT   3.451428       NaN
-2026-12-23 rtt_5020   IGD.MI  5.150000   EXIT LONG   4.895715       NaN
-2026-12-23 rtt_5020  INDB.MI 20.000000   EXIT LONG  19.585713       NaN
-2026-12-23 rtt_5020   PIA.MI  2.278000   EXIT LONG   2.172571       NaN
-2026-12-23 rtt_5020   PRO.MI  1.594000 ENTER SHORT   1.667714  4.624486
-2026-12-23 rtt_5020  SERI.MI  1.608000  EXIT SHORT   1.685429       NaN
-2026-12-23 rtt_5020   TXT.MI 50.200001 ENTER SHORT  53.300003  6.175302
-2026-12-23 rtt_5020   U24.MI  0.160000   EXIT LONG   0.152857       NaN
-2026-12-22 rtt_5020   PTR.MI  2.000000 ENTER SHORT   2.122857  6.142856
+ last_date   signal  ticker  price      action  stop_loss  risk_pct
+2026-12-28 rtt_5020  ABP.MI  5.500 ENTER SHORT   5.657143  2.857144
+2026-12-28 rtt_5020 ABTG.MI  0.620 ENTER SHORT   0.686429 10.714292
+2026-12-28 rtt_5020  CBB.MI  0.602 ENTER SHORT   0.628857  4.461323
+2026-12-28 rtt_5020  EPH.MI  1.210 ENTER SHORT   1.325000  9.504138
+2026-12-28 rtt_5020  GHC.MI  5.040 ENTER SHORT   5.254286  4.251699
+2026-12-28 rtt_5020 MASI.MI  4.280   EXIT LONG   4.248572       NaN
+2026-12-28 rtt_5020  WBS.MI  1.550   EXIT LONG   1.431429       NaN
+2026-12-28 rtt_5020 ZEST.MI  0.119  EXIT SHORT   0.109100       NaN
+2026-12-23 rtt_5020  AMB.MI  0.398   EXIT LONG   0.388857       NaN
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-23)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-28)
 ===============================================================================================
