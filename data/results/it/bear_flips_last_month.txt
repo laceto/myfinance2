@@ -1,5 +1,5 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 55
+window: 1 month ago   events: 45
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
 
@@ -70,24 +70,4 @@ filter: marginabile=si only (short-sellable names)
    BRE.MI    1->-1   rbo_150       marg=si   BREMBO Producer Manufacturing
    ISP.MI    1->-1   rema_100150   marg=si   INTESA SANPAOLO Finance
 
--- 2026-11-27  (1 bear flips) --
-   LDO.MI    1->-1   rsma_50100150 marg=si   LEONARDO Electronic Technology
-
--- 2026-11-26  (3 bear flips) --
-   DIA.MI    1->-1   rbo_20        marg=si   DIASORIN Health Technology
-   DIA.MI    1->0    rtt_5020      marg=si   DIASORIN Health Technology
-   TRN.MI    1->-1   rsma_50100150 marg=si   TERNA Utilities
-
--- 2026-11-25  (3 bear flips) --
-   ENEL.MI   1->-1   rsma_50100150 marg=si   ENEL Utilities
-   IG.MI     1->-1   rsma_50100150 marg=si   ITALGAS Utilities
-   MAIRE.MI  1->-1   rema_50100150 marg=si   MAIRE Industrial Services
-
--- 2026-11-24  (1 bear flips) --
-   ACE.MI    1->-1   rsma_50100150 marg=si   ACEA Utilities
-
--- 2026-11-23  (2 bear flips) --
-   ISP.MI    1->-1   rbo_20        marg=si   INTESA SANPAOLO Finance
-   ISP.MI    0->-1   rtt_5020      marg=si   INTESA SANPAOLO Finance
-
-Most frequent flippers: TRN.MIx6, ANIM.MIx5, A2A.MIx5, BC.MIx5, IG.MIx4, SRG.MIx4, ISP.MIx3, ENEL.MIx3, HER.MIx3, DIA.MIx2
+Most frequent flippers: ANIM.MIx5, A2A.MIx5, TRN.MIx5, BC.MIx5, SRG.MIx4, HER.MIx3, IG.MIx3, BRE.MIx2, WBD.MIx2, BAMI.MIx2
