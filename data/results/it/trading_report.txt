@@ -1,18 +1,16 @@
 
 ===============================================================================================
-  ACTIONABLE TRADES: 2026-12-21 to 2026-12-28 (Last 4 Days)
+  ACTIONABLE TRADES: 2026-12-22 to 2026-12-29 (Last 4 Days)
 ===============================================================================================
  last_date   signal  ticker  price      action  stop_loss  risk_pct
-2026-12-28 rtt_5020  ABP.MI  5.500 ENTER SHORT   5.657143  2.857144
-2026-12-28 rtt_5020 ABTG.MI  0.620 ENTER SHORT   0.686429 10.714292
-2026-12-28 rtt_5020  CBB.MI  0.602 ENTER SHORT   0.628857  4.461323
-2026-12-28 rtt_5020  EPH.MI  1.210 ENTER SHORT   1.325000  9.504138
-2026-12-28 rtt_5020  GHC.MI  5.040 ENTER SHORT   5.254286  4.251699
-2026-12-28 rtt_5020 MASI.MI  4.280   EXIT LONG   4.248572       NaN
-2026-12-28 rtt_5020  WBS.MI  1.550   EXIT LONG   1.431429       NaN
-2026-12-28 rtt_5020 ZEST.MI  0.119  EXIT SHORT   0.109100       NaN
-2026-12-23 rtt_5020  AMB.MI  0.398   EXIT LONG   0.388857       NaN
+2026-12-29 rtt_5020  ADB.MI  8.900 ENTER SHORT   9.225714  3.659714
+2026-12-29 rtt_5020 ESAU.MI  2.600 ENTER SHORT   2.680000  3.076927
+2026-12-29 rtt_5020 GAMB.MI  0.330  EXIT SHORT   0.292000       NaN
+2026-12-29 rtt_5020  IGV.MI  1.902  EXIT SHORT   1.994571       NaN
+2026-12-29 rtt_5020  IRC.MI  2.000 ENTER SHORT   2.130714  6.535718
+2026-12-29 rtt_5020 JUVE.MI  1.720  ENTER LONG   1.596143  7.200997
+2026-12-29 rtt_5020  SGF.MI  2.385  ENTER LONG   2.283571  4.252768
 
 ===============================================================================================
-  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-28)
+  LATEST STATUS FOR ACTIVE SIGNALS (2026-12-29)
 ===============================================================================================
