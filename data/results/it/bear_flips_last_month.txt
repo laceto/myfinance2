@@ -1,7 +1,11 @@
 BEAR FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 45
+window: 1 month ago   events: 47
 change: state before->after  (1=bull, 0=neutral, -1=bear)
 filter: marginabile=si only (short-sellable names)
+
+-- 2026-12-29  (2 bear flips) --
+   A2A.MI    1->-1   rsma_50100    marg=si   A2A Utilities
+   A2A.MI    1->-1   rsma_50100150 marg=si   A2A Utilities
 
 -- 2026-12-21  (10 bear flips) --
    BRE.MI    1->-1   rsma_50100    marg=si   BREMBO Producer Manufacturing
@@ -70,4 +74,4 @@ filter: marginabile=si only (short-sellable names)
    BRE.MI    1->-1   rbo_150       marg=si   BREMBO Producer Manufacturing
    ISP.MI    1->-1   rema_100150   marg=si   INTESA SANPAOLO Finance
 
-Most frequent flippers: ANIM.MIx5, A2A.MIx5, TRN.MIx5, BC.MIx5, SRG.MIx4, HER.MIx3, IG.MIx3, BRE.MIx2, WBD.MIx2, BAMI.MIx2
+Most frequent flippers: A2A.MIx7, ANIM.MIx5, TRN.MIx5, BC.MIx5, SRG.MIx4, HER.MIx3, IG.MIx3, BRE.MIx2, WBD.MIx2, BAMI.MIx2
