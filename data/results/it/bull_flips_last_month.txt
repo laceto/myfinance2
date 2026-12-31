@@ -1,6 +1,11 @@
 BULL FLIPS from daily_brief.txt (SIGNAL FLIPS section)
-window: 1 month ago   events: 100
+window: 1 month ago   events: 103
 change: state before->after  (1=bull, 0=neutral, -1=bear)
+
+-- 2026-12-30  (3 bull flips) --
+   DBA.MI    -1->1    rema_50100150 marg=NaN  DBA GROUP Industrial Services
+   MAIRE.MI  -1->1    rsma_100150   marg=si   MAIRE Industrial Services
+   MAIRE.MI  -1->1    rsma_50100150 marg=si   MAIRE Industrial Services
 
 -- 2026-12-29  (5 bull flips) --
    CALT.MI   -1->1    rema_50100150 marg=NaN  CALTAGIRONE Non-Energy Minerals
@@ -136,4 +141,4 @@ change: state before->after  (1=bull, 0=neutral, -1=bear)
 -- 2026-12-01  (1 bull flips) --
    TLS.MI    -1->1    rsma_50100150 marg=NaN  TELESIA Commercial Services
 
-Most frequent flippers: TLS.MIx7, TIP.MIx5, CALT.MIx5, LDO.MIx5, PLN.MIx5, FCT.MIx4, LUVE.MIx4, AVIO.MIx4, TEN.MIx4, PIRC.MIx4
+Most frequent flippers: TLS.MIx7, TIP.MIx5, CALT.MIx5, LDO.MIx5, PLN.MIx5, MAIRE.MIx5, FCT.MIx4, LUVE.MIx4, AVIO.MIx4, TEN.MIx4
