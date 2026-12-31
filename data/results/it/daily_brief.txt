@@ -1,57 +1,58 @@
 
 ====================================================================================================
-  DAILY BRIEF — 2026-12-29   (min_score=3  max_days=60  top_n=30  LM=on)
+  DAILY BRIEF — 2026-12-30   (min_score=3  max_days=60  top_n=30  LM=on)
 ====================================================================================================
 
   BULL CANDIDATES  (15 stocks)  — ranked by conviction (score + momentum + trend - staleness)
 ------------------------------------------------------------
 conviction score score_delta   symbol         name                 sector days_since_change     rl3 daily_return
-    10.880    10       0.000   AMP.MI     AMPLIFON  Distribution Services                 7   4.566        0.009
-    10.870    10       0.000   LDO.MI     LEONARDO  Electronic Technology                 8  18.843        0.007
-    10.780    10       0.000   ERG.MI          ERG              Utilities                13   8.260        0.006
-    10.680    10       0.000  ENAV.MI         ENAV         Transportation                19   1.542        0.003
-    10.630    10       0.000   TEN.MI      TENARIS    Non-Energy Minerals                22   8.760        0.009
-    10.550    10       0.000   SPM.MI       SAIPEM    Industrial Services                27   1.573        0.021
-    10.430    10       0.000  RACE.MI      FERRARI      Consumer Durables                34 125.219       -0.004
-     8.000     6       2.000 MAIRE.MI        MAIRE    Industrial Services                 0   4.646        0.012
-     7.880     7       0.000  NEXI.MI         NEXI                Finance                 7   1.797        0.009
-     7.870     7       0.000   CPR.MI      CAMPARI  Consumer Non-Durables                 8   2.253       -0.003
-     7.780     7       0.000   SFL.MI SAFILO GROUP      Health Technology                13   0.637       -0.014
-     6.770     6       0.000   UNI.MI       UNIPOL                Finance                14  10.132       -0.002
-     6.680     6       0.000   FCT.MI  FINCANTIERI Producer Manufacturing                19   4.535       -0.001
-     4.770     4       0.000   ENI.MI          ENI        Energy Minerals                14   9.513        0.019
-     3.200     3       0.000   UCG.MI    UNICREDIT                Finance                48  30.171        0.012
+    13.000    10       4.000 MAIRE.MI        MAIRE    Industrial Services                 0   4.646       -0.001
+    10.870    10       0.000   AMP.MI     AMPLIFON  Distribution Services                 8   4.566       -0.004
+    10.850    10       0.000   LDO.MI     LEONARDO  Electronic Technology                 9  18.843       -0.005
+    10.770    10       0.000   ERG.MI          ERG              Utilities                14   8.260       -0.010
+    10.670    10       0.000  ENAV.MI         ENAV         Transportation                20   1.542       -0.008
+    10.620    10       0.000   TEN.MI      TENARIS    Non-Energy Minerals                23   8.760        0.004
+    10.530    10       0.000   SPM.MI       SAIPEM    Industrial Services                28   1.573        0.009
+    10.420    10       0.000  RACE.MI      FERRARI      Consumer Durables                35 125.219        0.007
+     7.870     7       0.000  NEXI.MI         NEXI                Finance                 8   1.797        0.003
+     7.850     7       0.000   CPR.MI      CAMPARI  Consumer Non-Durables                 9   2.253        0.003
+     6.770     7       0.000   SFL.MI SAFILO GROUP      Health Technology                14   0.637       -0.014
+     6.750     6       0.000   UNI.MI       UNIPOL                Finance                15  10.132        0.003
+     6.670     6       0.000   FCT.MI  FINCANTIERI Producer Manufacturing                20   4.535        0.000
+     4.750     4       0.000   ENI.MI          ENI        Energy Minerals                15   9.513        0.001
+     3.180     3       0.000   UCG.MI    UNICREDIT                Finance                49  30.171        0.006
 
   BEAR CANDIDATES  (21 stocks, marginabile only)
 ------------------------------------------------------------
 conviction score score_delta  symbol                name                 sector days_since_change    rh3 daily_return
-    -7.000    -6      -4.000  A2A.MI                 A2A              Utilities                 0  1.040       -0.009
-    -6.570    -6       0.000  PRY.MI            PRYSMIAN Producer Manufacturing                34 53.885        0.002
-    -6.350    -6       0.000  PRT.MI            ESPRINET  Distribution Services                21  3.447        0.022
-    -5.930    -6       0.000 SFER.MI SALVATORE FERRAGAMO  Consumer Non-Durables                56  4.543       -0.012
-    -5.700    -6       0.000 MONC.MI             MONCLER  Consumer Non-Durables                42 19.759       -0.007
-    -5.220    -6       0.000  BGN.MI      BANCA GENERALI                Finance                13 27.460        0.004
-    -5.220    -6       0.000 ANIM.MI       ANIMA HOLDING                Finance                13  3.182        0.003
-    -5.130    -6       0.000  TRN.MI               TERNA              Utilities                 8  4.176       -0.003
-    -5.130    -6       0.000  IRE.MI                IREN              Utilities                 8  1.057        0.003
-    -3.450    -4       0.000  ISP.MI     INTESA SANPAOLO                Finance                27  2.745        0.006
-    -3.300    -3       0.000 TGYM.MI           TECHNOGYM      Consumer Durables                18  5.696        0.008
-    -3.230    -3       0.000  BSS.MI              BIESSE Producer Manufacturing                14  4.148        0.009
-    -3.200    -3       0.000   IG.MI             ITALGAS              Utilities                12  3.233       -0.001
-    -3.200    -3       0.000 MARR.MI                MARR  Distribution Services                12  2.790       -0.009
-    -3.130    -3       0.000  HER.MI                HERA              Utilities                 8  1.615       -0.005
-    -3.130    -3       0.000  BRE.MI              BREMBO Producer Manufacturing                 8  4.478        0.008
-     2.870     3       0.000 ENEL.MI                ENEL              Utilities                 8  4.276       -0.008
-     9.420    10       0.000  REY.MI               REPLY    Commercial Services                35 45.404        0.004
-     9.780    10       0.000   IP.MI     INTERPUMP GROUP Producer Manufacturing                13 17.196       -0.005
-     9.800    10       0.000  INW.MI               INWIT         Communications                12  3.348        0.000
-    10.780    10       0.000  DIA.MI            DIASORIN      Health Technology                13 34.415        0.009
+    -6.580    -6       0.000  PRY.MI            PRYSMIAN Producer Manufacturing                35 53.885       -0.008
+    -6.370    -6       0.000  PRT.MI            ESPRINET  Distribution Services                22  3.447        0.002
+    -5.950    -6       0.000 SFER.MI SALVATORE FERRAGAMO  Consumer Non-Durables                57  4.543       -0.005
+    -5.720    -6       0.000 MONC.MI             MONCLER  Consumer Non-Durables                43 19.759       -0.006
+    -5.230    -6       0.000 ANIM.MI       ANIMA HOLDING                Finance                14  3.182        0.000
+    -5.230    -6       0.000  BGN.MI      BANCA GENERALI                Finance                14 27.460       -0.001
+    -5.150    -6       0.000  IRE.MI                IREN              Utilities                 9  1.057       -0.005
+    -5.150    -6       0.000  TRN.MI               TERNA              Utilities                 9  4.176        0.001
+    -5.020    -6       0.000  A2A.MI                 A2A              Utilities                 1  1.040        0.000
+    -3.320    -3       0.000 TGYM.MI           TECHNOGYM      Consumer Durables                19  5.696       -0.013
+    -3.250    -3       0.000  BSS.MI              BIESSE Producer Manufacturing                15  4.148       -0.013
+    -3.220    -3       0.000   IG.MI             ITALGAS              Utilities                13  3.233        0.000
+    -3.220    -3       0.000 MARR.MI                MARR  Distribution Services                13  2.790        0.000
+    -3.150    -3       0.000  BRE.MI              BREMBO Producer Manufacturing                 9  4.478       -0.012
+    -3.150    -3       0.000  HER.MI                HERA              Utilities                 9  1.615       -0.003
+    -3.000    -4       0.000  ISP.MI     INTESA SANPAOLO                Finance                 0  2.745        0.003
+     2.850     3       0.000 ENEL.MI                ENEL              Utilities                 9  4.276        0.004
+     9.400    10       0.000  REY.MI               REPLY    Commercial Services                36 45.404        0.003
+     9.770    10       0.000   IP.MI     INTERPUMP GROUP Producer Manufacturing                14 17.196        0.000
+     9.780    10       0.000  INW.MI               INWIT         Communications                13  3.348        0.016
+    10.770    10       0.000  DIA.MI            DIASORIN      Health Technology                14 34.415       -0.006
 
-  REGIME FLIPS — last 30 days  (14 events)
+  REGIME FLIPS — last 30 days  (15 events)
 ------------------------------------------------------------
 date_regime_change  symbol             name  rrg
-        2026-12-28  ECK.MI        ECOSUNTEK  1.0
+        2026-12-30   UD.MI          UNIDATA  1.0
         2026-12-28  CED.MI CALTAGIRONE EDIT  1.0
+        2026-12-28  ECK.MI        ECOSUNTEK  1.0
         2026-12-28 CELL.MI     CELLULARLINE  1.0
         2026-12-22  LON.MI LONGINO&CARDENAL  1.0
         2026-12-18  MFT.MI    MATICA FINTEC  1.0
@@ -65,70 +66,72 @@ date_regime_change  symbol             name  rrg
         2026-12-07  TXT.MI  TXT E-SOLUTIONS  1.0
         2026-12-03   BO.MI       BORGOSESIA  1.0
 
-  VOLUME MOVERS — 2026-12-29  (top 15)
+  VOLUME MOVERS — 2026-12-30  (top 15)
 ------------------------------------------------------------
   symbol                     name                 sector     volume
-  ISP.MI          INTESA SANPAOLO                Finance 30158755.0
-  TSL.MI                TESSELLIS         Communications 26680021.0
-STLAM.MI               STELLANTIS      Consumer Durables 25481251.0
-  FDA.MI                    FIDIA Producer Manufacturing 22365436.0
- ENEL.MI                     ENEL              Utilities 10148538.0
-  SPM.MI                   SAIPEM    Industrial Services  9278742.0
- BMPS.MI BANCA MONTE PASCHI SIENA                Finance  6310420.0
-  A2A.MI                      A2A              Utilities  5587424.0
-  ENI.MI                      ENI        Energy Minerals  5147814.0
-  BFF.MI                 BFF BANK                Finance  4910312.0
- NEXI.MI                     NEXI                Finance  4220608.0
-  SRG.MI                     SNAM              Utilities  3668429.0
-  BPE.MI               BPER BANCA                Finance  3519455.0
-  WBD.MI                  WEBUILD    Industrial Services  3248693.0
-  MTV.MI                 MONDO TV      Consumer Services  3246018.0
+STLAM.MI               STELLANTIS      Consumer Durables 28138854.0
+  ISP.MI          INTESA SANPAOLO                Finance 26078933.0
+  TSL.MI                TESSELLIS         Communications 23489518.0
+  FDA.MI                    FIDIA Producer Manufacturing 15023596.0
+  SPM.MI                   SAIPEM    Industrial Services 10346697.0
+ ENEL.MI                     ENEL              Utilities  8165586.0
+  BFF.MI                 BFF BANK                Finance  7251505.0
+  ENI.MI                      ENI        Energy Minerals  4628082.0
+  SRG.MI                     SNAM              Utilities  4164854.0
+ BMPS.MI BANCA MONTE PASCHI SIENA                Finance  3817017.0
+  A2A.MI                      A2A              Utilities  3662911.0
+ NEXI.MI                     NEXI                Finance  3631538.0
+  BPE.MI               BPER BANCA                Finance  3511813.0
+  WBD.MI                  WEBUILD    Industrial Services  2646375.0
+  UCG.MI                UNICREDIT                Finance  2644881.0
 
-  SIGNAL FLIPS — last bar  (20 flips across 8 methods)
+  SIGNAL FLIPS — last bar  (22 flips across 8 methods)
 ------------------------------------------------------------
-  [rbo_150]
-direction   symbol  name              sector marginabile change
-bull_flip MAIRE.MI MAIRE Industrial Services          si -1 → 1
-
   [rbo_20]
 direction  symbol          name                 sector marginabile change
+bear_flip  CVG.MI   CONVERGENZE         Communications         NaN 1 → -1
 bear_flip ESAU.MI  ESAUTOMOTION Producer Manufacturing         NaN 1 → -1
 bear_flip  GIS.MI GISMONDI 1754      Consumer Durables         NaN 1 → -1
-bear_flip  IRC.MI          IRCE Producer Manufacturing         NaN 1 → -1
-bull_flip  SGF.MI        SOGEFI Producer Manufacturing         NaN -1 → 1
+bear_flip GRAL.MI        GRIFAL     Process Industries         NaN 1 → -1
+bear_flip  MOL.MI   MUTUIONLINE    Commercial Services         NaN 1 → -1
 
   [rbo_50]
-direction symbol                                   name            sector marginabile change
-bear_flip ADB.MI AEROPORTO GUGLIELMO MARCONI DI BOLOGNA    Transportation         NaN 1 → -1
-bear_flip GIS.MI                          GISMONDI 1754 Consumer Durables         NaN 1 → -1
+direction symbol          name            sector marginabile change
+bear_flip CVG.MI   CONVERGENZE    Communications         NaN 1 → -1
+bear_flip GIS.MI GISMONDI 1754 Consumer Durables         NaN 1 → -1
+
+  [rema_100150]
+direction symbol        name  sector marginabile change
+bear_flip   B.MI BASTOGI SPA Finance         NaN 1 → -1
 
   [rema_50100150]
-direction  symbol        name              sector marginabile change
-bull_flip CALT.MI CALTAGIRONE Non-Energy Minerals         NaN -1 → 1
-bull_flip  PLN.MI    PLANETEL      Communications         NaN -1 → 1
+direction symbol      name              sector marginabile change
+bull_flip DBA.MI DBA GROUP Industrial Services         NaN -1 → 1
 
   [rsma_100150]
-direction symbol     name                sector marginabile change
-bear_flip ETH.MI EUROTECH Electronic Technology         NaN 1 → -1
+direction   symbol                 name              sector marginabile change
+bear_flip   GHC.MI GAROFALO HEALTH CARE     Health Services         NaN 1 → -1
+bear_flip   ISP.MI      INTESA SANPAOLO             Finance          si 1 → -1
+bull_flip MAIRE.MI                MAIRE Industrial Services          si -1 → 1
 
   [rsma_50100]
-direction symbol              name                 sector marginabile change
-bear_flip A2A.MI               A2A              Utilities          si 1 → -1
-bear_flip GEL.MI               GEL Producer Manufacturing         NaN 1 → -1
-bear_flip TYA.MI TOSCANA AEROPORTI         Transportation         NaN 1 → -1
+direction  symbol        name                 sector marginabile change
+bear_flip  GEL.MI         GEL Producer Manufacturing         NaN 1 → -1
+bear_flip LNDR.MI LANDI RENZO Producer Manufacturing         NaN 1 → -1
 
   [rsma_50100150]
-direction symbol name                 sector marginabile change
-bear_flip A2A.MI  A2A              Utilities          si 1 → -1
-bear_flip GEL.MI  GEL Producer Manufacturing         NaN 1 → -1
+direction   symbol        name                 sector marginabile change
+bear_flip   GEL.MI         GEL Producer Manufacturing         NaN 1 → -1
+bear_flip  LNDR.MI LANDI RENZO Producer Manufacturing         NaN 1 → -1
+bull_flip MAIRE.MI       MAIRE    Industrial Services          si -1 → 1
 
   [rtt_5020]
-direction  symbol                                   name                 sector marginabile change
-bear_flip  ADB.MI AEROPORTO GUGLIELMO MARCONI DI BOLOGNA         Transportation         NaN 0 → -1
-bear_flip ESAU.MI                           ESAUTOMOTION Producer Manufacturing         NaN 0 → -1
-bear_flip  GIS.MI                          GISMONDI 1754      Consumer Durables         NaN 1 → -1
-bear_flip  IRC.MI                                   IRCE Producer Manufacturing         NaN 0 → -1
-bull_flip  SGF.MI                                 SOGEFI Producer Manufacturing         NaN  0 → 1
+direction  symbol          name                 sector marginabile change
+bear_flip  CVG.MI   CONVERGENZE         Communications         NaN 1 → -1
+bear_flip ESAU.MI  ESAUTOMOTION Producer Manufacturing         NaN 0 → -1
+bear_flip  GIS.MI GISMONDI 1754      Consumer Durables         NaN 1 → -1
+bear_flip GRAL.MI        GRIFAL     Process Industries         NaN  1 → 0
+bear_flip  MOL.MI   MUTUIONLINE    Commercial Services         NaN  1 → 0
 
 ====================================================================================================
   Full detail -> data/results/it/daily_brief.xlsx
